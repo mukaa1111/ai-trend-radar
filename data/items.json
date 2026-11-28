@@ -4476,5 +4476,86 @@
       "GeekNews·HN에선 Lean 검증의 신뢰와 수학자 역할 변화를 두고 의견이 갈린다."
     ],
     "why": "AI 결과물은 '검증하는 힘'이 핵심 스킬이 된다."
+  },
+  {
+    "date": "2026-11-29",
+    "lang": "en",
+    "paid": false,
+    "coi": "",
+    "area": "",
+    "reaction": "",
+    "tags": [
+      "AI트렌드",
+      "해볼것"
+    ],
+    "published": "2026-11-28",
+    "title": "설명 그림은 이미지 모델 말고 코드(SVG)로",
+    "source": "Simon Willison",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "summary": [
+      "최신 LLM은 SVG·HTML 같은 코드로 그림을 그려 텍스트·레이어를 직접 고칠 수 있다.",
+      "저자는 포스터를 여러 번 프롬프트로 고쳤고, 사실 사진엔 이미지 모델이 낫다고 인정한다."
+    ],
+    "why": "교육 도식·포스터를 AI에게 만들게 하고 우리가 고치기 쉽다."
+  },
+  {
+    "date": "2026-11-29",
+    "lang": "en",
+    "paid": false,
+    "coi": "발표 주체 OpenClaw가 평가 대상 중 하나",
+    "area": "",
+    "reaction": "",
+    "tags": [
+      "AI트렌드"
+    ],
+    "published": "2026-11-24",
+    "title": "ShellBench: 업무형 에이전트 상위권은 62%대",
+    "source": "OpenClaw 블로그",
+    "url": "https://openclaw.ai/blog/shellbench",
+    "summary": [
+      "실제 에이전트 사용 패턴 과제 100개로 12개 모델을 채점, 상위 3개는 61~62%로 1.1%p 차이다.",
+      "정답 실행의 9.9%는 안전 요건을 어겼고, 근거 파일 미제시로 실패한 경우도 많았다."
+    ],
+    "why": "에이전트 교육엔 결과 검증·근거 확인 습관이 필수다."
+  },
+  {
+    "date": "2026-11-29",
+    "lang": "en",
+    "paid": false,
+    "coi": "Express Employment·Harris Poll 설문",
+    "area": "",
+    "reaction": "",
+    "tags": [
+      "학습변화관리"
+    ],
+    "published": "2026-11-25",
+    "title": "채용 관리자 76%, 올해 직원 재교육 계획",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/",
+    "summary": [
+      "재교육 계획 76%(2025년 봄 64%), 새 직무에 외부 채용보다 재교육 선호 86%.",
+      "사내 교육의 58%는 근무시간 중 진행, AI 활용 교육 지원은 약 4분의 1이다."
+    ],
+    "why": "근무시간 내 사내 교육이 표준이 되고 있다."
+  },
+  {
+    "date": "2026-11-29",
+    "lang": "en",
+    "paid": false,
+    "coi": "",
+    "area": "조직문화·심리적 안전감",
+    "reaction": "",
+    "tags": [
+      "탐색주제"
+    ],
+    "published": "2026-11-23",
+    "title": "성장엔 '고요'와 '낯선 경험'이 부족하다",
+    "source": "MIT Sloan Management Review",
+    "url": "https://sloanreview.mit.edu/article/the-trouble-with-continuous-personal-growth/",
+    "summary": [
+      "린다 그래튼의 550명 이상 자가진단에서 '고요(성찰 여유)'가 8개 요소 중 가장 약했다.",
+      "77%가 새 도구를 실험하지만 74%는 기술 활용이 일관되지 않다고 답했다."
+    ],
+    "why": "AI 실험 문화엔 성찰 시간과 새 경험 설계가 함께 필요하다."
   }
 ]
