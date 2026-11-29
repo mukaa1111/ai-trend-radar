@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-11-30",
+  "date": "2026-11-30",
+  "label": "코드로 도식 그리기",
+  "text": "AI에 내가 쓰는 업무 흐름 도식 하나를 SVG 코드로 그려 달라 하고 글자 두 곳을 고친다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-11-28",
   "date": "2026-11-28",
   "label": "두 AI에 같은 일 시키기",
@@ -92,7 +106,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false

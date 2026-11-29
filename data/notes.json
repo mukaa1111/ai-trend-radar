@@ -90,6 +90,13 @@
       "liked": true,
       "memo": "",
       "private": false
+    },
+    {
+      "date": "2026-11-30",
+      "url": "https://github.com/google-gemini/demolab",
+      "liked": true,
+      "memo": "직접 저장",
+      "private": false
     }
   ],
   "memos": [
