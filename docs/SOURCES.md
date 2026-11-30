@@ -94,3 +94,4 @@
 - Latent Space, Every (Dan Shipper) — 개발자·빌더 성향이 강함
 - NBER 논문 (w31161, w33795, w33641) — 월 1회 직접 읽기용
 - LinkedIn의 Ravin Jesuthasan, Lynda Gratton 글 — 로그인 필요해 자동 수집 어려움
+- Hugging Face Daily Papers (https://huggingface.co/papers) — 최신 AI 논문 모음(옛 Papers with Code는 2025-07 종료되어 이곳으로 넘어감). 개발자용 논문 위주라 지금 브리프에는 안 맞음. **개발자 대상 과정을 기획할 때 참고할 소스** (2026-11-30 메모)
