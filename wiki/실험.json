@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-01",
+  "date": "2026-12-01",
+  "label": "AI 리서치 지시문 비교",
+  "text": "내가 궁금한 주제 하나를 \"하위 질문 3~5개로 나눠 출처 링크와 함께\" 조사시켜 평소 결과와 견준다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-11-30",
   "date": "2026-11-30",
   "label": "코드로 도식 그리기",
@@ -92,7 +106,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false
