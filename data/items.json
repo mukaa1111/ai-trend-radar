@@ -4697,5 +4697,99 @@
       "게임 개발 경험이 없던 대표가 AI로 코드를 대부분 쓴 게임을 스팀에 냈고 첫 주 20만 장 넘게 팔렸다."
     ],
     "why": "만드는 힘보다 AI 결과를 검증하는 체계가 경쟁력이다."
+  },
+  {
+    "date": "2026-12-02",
+    "title": "메타 AI '뮤즈', 선물 5개 사다 11번 막혔다",
+    "source": "AI타임스",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217996",
+    "lang": "ko",
+    "tags": [
+      "AI트렌드"
+    ],
+    "summary": [
+      "예산 200달러로 선물 5개를 샀지만 기한 안에 도착한 건 2개뿐이었다.",
+      "아마존은 뮤즈 접근을 거절했고, 콜스는 외부 AI의 직접 구매를 막는다."
+    ],
+    "why": "쇼핑 에이전트는 '접근 가능한 가게' 위주로 추천할 수 있다.",
+    "reaction": "",
+    "area": "",
+    "paid": false,
+    "coi": ""
+  },
+  {
+    "date": "2026-12-02",
+    "title": "아마존, AI 에이전트와 함께 쓰는 오피스 'Quick' 공개",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+    "lang": "en",
+    "tags": [
+      "AI트렌드"
+    ],
+    "summary": [
+      "AI 에이전트가 자기 커서로 문서를 고치고, 수정 내역과 댓글 답변을 남긴다.",
+      "문서는 12월 미리보기, 시트·슬라이드는 2027년 1월 예정. 가격은 미공개."
+    ],
+    "why": "사내 문서 도구도 '사람+에이전트 공동 편집'으로 바뀐다.",
+    "reaction": "제품 헌트 댓글은 \"AI가 틀릴 때 어떻게 되나가 관건\"이라 본다.",
+    "area": "",
+    "paid": false,
+    "coi": "아마존 자사 소개"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "몰릭: 개인은 빨라졌는데 조직은 그대로다",
+    "source": "One Useful Thing",
+    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "lang": "en",
+    "tags": [
+      "학습변화관리"
+    ],
+    "summary": [
+      "AI 이득은 개인에게 쏠리고, 팀 단위 조율·교육이 못 따라간다고 짚는다.",
+      "방향은 리더, 스킬을 시험하는 '랩', 자동화할 일을 찾는 '크라우드' 세 축이다."
+    ],
+    "why": "교육은 개인 활용을 넘어 팀의 AI 역할 정하기까지 가야 한다.",
+    "reaction": "",
+    "area": "",
+    "paid": false,
+    "coi": ""
+  },
+  {
+    "date": "2026-12-02",
+    "title": "AI 쓰는 직원 59% \"나는 AI를 관리한다\"",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/",
+    "lang": "en",
+    "tags": [
+      "탐색주제"
+    ],
+    "summary": [
+      "5천 명 가까이 조사: 여러 AI를 쓰는 사람 59%가 위임·관리가 책임이라 답했다.",
+      "그 일이 직무기술서·성과 목표에 있다는 답은 24%였다."
+    ],
+    "why": "'AI 위임·검토 역량'을 교육과 평가 언어로 바꿔야 한다.",
+    "reaction": "",
+    "area": "리더·관리자",
+    "paid": false,
+    "coi": "구직 플랫폼 JobAssist 조사"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "아마추어가 AI와 왜소행성 후보를 찾았다",
+    "source": "Hacker News",
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "lang": "en",
+    "tags": [
+      "기술화제"
+    ],
+    "summary": [
+      "천문 비전문가가 공개된 관측 자료를 Claude와 분석해 왜소행성 후보를 찾았다고 밝혔다."
+    ],
+    "why": "공개 자료와 AI가 있으면 전문 영역의 진입 문턱이 낮아진다.",
+    "reaction": "",
+    "area": "",
+    "paid": false,
+    "coi": ""
   }
 ]
