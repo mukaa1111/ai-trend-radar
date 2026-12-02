@@ -4791,5 +4791,100 @@
     "area": "",
     "paid": false,
     "coi": ""
+  },
+  {
+    "date": "2026-12-03",
+    "title": "아마존, 오픈 웨이트 모델 '에르고' 공개",
+    "source": "Amazon 자사 발표",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "lang": "en",
+    "tags": [
+      "AI트렌드"
+    ],
+    "summary": [
+      "코딩 벤치마크 7개에서 미국 오픈 웨이트 모델 1위라고 밝혔다.",
+      "작업당 약 1.41달러, 경쟁 모델보다 약 10% 싸고 약 50% 빠르다고 한다."
+    ],
+    "why": "사내용 모델 선택지가 늘지만 수치는 자사 평가다.",
+    "reaction": "HN 댓글은 \"라이선스가 진짜 오픈이 아니다\"와 빠른 검열 해제 공개로 갈린다.",
+    "area": "",
+    "paid": false,
+    "coi": "아마존 자체 평가"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "챗GPT '닷츠', 플러스·비즈니스로 확대",
+    "source": "OpenAI 자사 발표",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "lang": "en",
+    "tags": [
+      "AI트렌드",
+      "해볼것"
+    ],
+    "summary": [
+      "먼저 알아채고 일을 이어 가는 비서로, 슬랙·전화·챗GPT에서 부른다.",
+      "플러스·프로·비즈니스에 포함, 기업용은 2027년 1월 13일까지 무료 체험이다."
+    ],
+    "why": "직원이 '일 맡기는 법'을 배워야 하는 단계로 간다.",
+    "reaction": "초기 후기는 청구서 처리 호평과 느림·권한 풀림 불만이 갈린다(검색 요약).",
+    "area": "",
+    "paid": false,
+    "coi": "OpenAI 자사 발표"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "HR 리더 64%는 '필요 스킬'을 안다는데",
+    "source": "Chief Learning Officer",
+    "url": "https://www.chieflearningofficer.com/2026/12/01/closing-the-skills-visibility-gap/",
+    "lang": "en",
+    "tags": [
+      "학습변화관리"
+    ],
+    "summary": [
+      "HR 리더 64%는 필요한 스킬을 안다지만 직원이 갖췄다는 확신은 43%였다.",
+      "스킬 격차 분석을 정기적으로 하는 곳은 44%에 그쳤다."
+    ],
+    "why": "AI 교육 전에 '누가 무엇을 하는지' 먼저 봐야 한다.",
+    "reaction": "",
+    "area": "",
+    "paid": false,
+    "coi": "대학 후원 조사 인용"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "직원들은 왜 AI 쓰는 걸 숨길까",
+    "source": "Ben's Bites",
+    "url": "https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai",
+    "lang": "en",
+    "tags": [
+      "탐색주제"
+    ],
+    "summary": [
+      "직장에서는 AI 사용을 밝히면 게을러 보여 숨기는 경우가 많다고 짚는다.",
+      "덴마크 조사에서 관리자가 지지한 곳은 3분의 2가 매일 AI를 썼다."
+    ],
+    "why": "프롬프트를 공개로 나누는 장이 가장 싼 변화관리다.",
+    "reaction": "",
+    "area": "조직문화·심리적 안전감",
+    "paid": false,
+    "coi": "개인 의견"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "'AI가 RSA 암호를 깼다'는 소문의 진실",
+    "source": "argmin.net",
+    "url": "https://www.argmin.net/p/cryptopocalypse",
+    "lang": "en",
+    "tags": [
+      "기술화제"
+    ],
+    "summary": [
+      "업계 소문과 보도로 퍼졌지만 실제 결과는 특정 양자 암호 방식에 대한 이론 연구였다."
+    ],
+    "why": "소문 속도보다 원문 확인이 먼저다.",
+    "reaction": "",
+    "area": "",
+    "paid": false,
+    "coi": ""
   }
 ]
