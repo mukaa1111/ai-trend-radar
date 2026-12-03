@@ -1,208 +1,213 @@
 {
-  "reactions": [
-    {
-      "date": "2026-11-03",
-      "url": "https://joshbersin.com/podcast/draup-ceo-vijay-swami-helps-companies-transform-work-for-ai/",
-      "liked": true,
-      "memo": "팀공유",
-      "private": false
-    },
-    {
-      "date": "2026-11-03",
-      "url": "https://karpathy.bearblog.dev/hacker-tube/",
-      "liked": true,
-      "memo": "카파시햄이 만든 큐레이션 방식 유튜브 (직접 저장)",
-      "private": false
-    },
-    {
-      "date": "2026-11-05",
-      "url": "https://zexea-education.com/blog/ppt-master-claude-code-deck",
-      "liked": true,
-      "memo": "오늘 쇼츠릴스 올릴 내용인데 좋은 것 같다. 바로 ppt 작업, 퀄 좋음 (직접 저장)",
-      "private": false
-    },
-    {
-      "date": "2026-11-06",
-      "url": "https://m.aitimes.com:443/news/articleView.html?idxno=217019",
-      "liked": true,
-      "memo": "감독능력 글",
-      "private": false
-    },
-    {
-      "date": "2026-11-07",
-      "url": "https://llm-wiki-setup-guide.vercel.app/",
-      "liked": true,
-      "memo": "직접 저장",
-      "private": false
-    },
-    {
-      "date": "2026-11-10",
-      "url": "https://www.hrdive.com/news/companies-are-not-saving-money-with-ai/873110/",
-      "liked": true,
-      "memo": "기억",
-      "private": false
-    },
-    {
-      "date": "2026-11-11",
-      "url": "https://blog.secondbrush.co.kr/dailyprompt-845/",
-      "liked": true,
-      "memo": "",
-      "private": false
-    },
-    {
-      "date": "2026-11-12",
-      "url": "https://ramp.com/blog/how-to-give-ai-context",
-      "liked": true,
-      "memo": "기억",
-      "private": false
-    },
-    {
-      "date": "2026-11-17",
-      "url": "https://www.hrdive.com/news/pwc-critical-thinking-assessment/874778/",
-      "liked": true,
-      "memo": "기억해줘",
-      "private": false
-    },
-    {
-      "date": "2026-11-22",
-      "url": "https://www.cs.cmu.edu/learn/",
-      "liked": true,
-      "memo": "기억",
-      "private": false
-    },
-    {
-      "date": "2026-11-24",
-      "url": "https://www.linkedin.com/posts/duckjungkim_%ED%81%B4%EB%A1%9C%EB%93%9C%EC%99%80-%ED%95%A8%EA%BB%98-pi-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%95%98%EA%B8%B0-%EA%B8%B0%EC%A1%B4%EC%97%90-pi%EB%8A%94-%EC%BB%A8%EC%84%A4%ED%84%B4%ED%8A%B8%EB%82%98-%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A0%84%EB%AC%B8%EA%B0%80%EC%9D%98-activity-7523028122372567040-PbZy",
-      "liked": true,
-      "memo": "직접 저장",
-      "private": false
-    },
-    {
-      "date": "2026-11-24",
-      "url": "https://www.linkedin.com/posts/duckjungkim_github-morlutorea-reverse-engineer-anything-activity-7523646340367568896--MQ6",
-      "liked": true,
-      "memo": "직접 저장",
-      "private": false
-    },
-    {
-      "date": "2026-11-24",
-      "url": "https://www.chieflearningofficer.com/2026/11/23/your-facilitator-pool-is-your-largest-unmeasured-variable/",
-      "liked": true,
-      "memo": "",
-      "private": false
-    },
-    {
-      "date": "2026-11-30",
-      "url": "https://github.com/google-gemini/demolab",
-      "liked": true,
-      "memo": "직접 저장",
-      "private": false
-    },
-    {
-      "date": "2026-12-02",
-      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-      "liked": true,
-      "memo": "기억",
-      "private": false
-    }
-  ],
-  "memos": [
-    {
-      "date": "2026-11-03",
-      "text": "Llm위키 유지 방식",
-      "private": false
-    }
-  ],
-  "experiments": [
-    {
-      "brief": "2026-10-19",
-      "date": "2026-10-19",
-      "label": "NotebookLM으로 과정 학습 도우미 만들기"
-    },
-    {
-      "brief": "2026-10-19-2",
-      "date": "2026-10-19",
-      "label": "반복 업무 하나를 AI/검토/직접으로 나누기"
-    },
-    {
-      "brief": "2026-10-20",
-      "date": "2026-10-20",
-      "label": "'정답 전에 근거부터 묻는' Claude 지침"
-    },
-    {
-      "brief": "2026-10-21",
-      "date": "2026-10-21",
-      "label": "교육 설문을 AI 차트 3개로 맡기고 검산"
-    },
-    {
-      "brief": "2026-10-22",
-      "date": "2026-10-22",
-      "label": "직무 하나를 과업 10개로 쪼개 분류"
-    },
-    {
-      "brief": "2026-10-23",
-      "date": "2026-10-23",
-      "label": "팀원 5명에게 AI 사용 익명 3문항"
-    },
-    {
-      "brief": "2026-10-24",
-      "date": "2026-10-24",
-      "label": "반복 업무 절차를 SKILL.md 한 장으로"
-    },
-    {
-      "brief": "2026-10-25",
-      "date": "2026-10-25",
-      "label": "AI로 한 일, '내 역량인가' 5문항 점검"
-    },
-    {
-      "brief": "2026-10-26",
-      "date": "2026-10-26",
-      "label": "베르신 5단계로 직무 한 장 채우기"
-    },
-    {
-      "brief": "2026-10-27",
-      "date": "2026-10-27",
-      "label": "주간 보고서를 HTML 대시보드로"
-    },
-    {
-      "brief": "2026-10-28",
-      "date": "2026-10-28",
-      "label": "로컬 AI 앱(Hob)으로 PDF 요약 비교"
-    },
-    {
-      "brief": "2026-10-28-2",
-      "date": "2026-10-28",
-      "label": "지니 4 대기 명단 + 시뮬레이션 상황 적기"
-    },
-    {
-      "brief": "2026-10-29",
-      "date": "2026-10-29",
-      "label": "학습 전이 퀴즈 게임 만들어 보기"
-    },
-    {
-      "brief": "2026-10-30",
-      "date": "2026-10-30",
-      "label": "교육 뒤 실제 적용 사례 수 세기"
-    },
-    {
-      "brief": "2026-10-31",
-      "date": "2026-10-31",
-      "label": "AI 사용자 5명 '값진 일·절약 시간' 3문항"
-    },
-    {
-      "brief": "2026-11-01",
-      "date": "2026-11-01",
-      "label": "제미나이로 옛 교육 PDF 한 장 요약"
-    },
-    {
-      "brief": "2026-11-02",
-      "date": "2026-11-02",
-      "label": "팀이 챗GPT에 시키는 일 3가지 설문"
-    },
-    {
-      "brief": "2026-11-03",
-      "date": "2026-11-03",
-      "label": "AI 사용 설문 문항 '무엇에 쓰나'로 고치기"
-    }
-  ]
+ "reactions": [
+  {
+   "date": "2026-11-03",
+   "url": "https://joshbersin.com/podcast/draup-ceo-vijay-swami-helps-companies-transform-work-for-ai/",
+   "liked": true,
+   "memo": "팀공유",
+   "private": false
+  },
+  {
+   "date": "2026-11-03",
+   "url": "https://karpathy.bearblog.dev/hacker-tube/",
+   "liked": true,
+   "memo": "카파시햄이 만든 큐레이션 방식 유튜브 (직접 저장)",
+   "private": false
+  },
+  {
+   "date": "2026-11-05",
+   "url": "https://zexea-education.com/blog/ppt-master-claude-code-deck",
+   "liked": true,
+   "memo": "오늘 쇼츠릴스 올릴 내용인데 좋은 것 같다. 바로 ppt 작업, 퀄 좋음 (직접 저장)",
+   "private": false
+  },
+  {
+   "date": "2026-11-06",
+   "url": "https://m.aitimes.com:443/news/articleView.html?idxno=217019",
+   "liked": true,
+   "memo": "감독능력 글",
+   "private": false
+  },
+  {
+   "date": "2026-11-07",
+   "url": "https://llm-wiki-setup-guide.vercel.app/",
+   "liked": true,
+   "memo": "직접 저장",
+   "private": false
+  },
+  {
+   "date": "2026-11-10",
+   "url": "https://www.hrdive.com/news/companies-are-not-saving-money-with-ai/873110/",
+   "liked": true,
+   "memo": "기억",
+   "private": false
+  },
+  {
+   "date": "2026-11-11",
+   "url": "https://blog.secondbrush.co.kr/dailyprompt-845/",
+   "liked": true,
+   "memo": "",
+   "private": false
+  },
+  {
+   "date": "2026-11-12",
+   "url": "https://ramp.com/blog/how-to-give-ai-context",
+   "liked": true,
+   "memo": "기억",
+   "private": false
+  },
+  {
+   "date": "2026-11-17",
+   "url": "https://www.hrdive.com/news/pwc-critical-thinking-assessment/874778/",
+   "liked": true,
+   "memo": "기억해줘",
+   "private": false
+  },
+  {
+   "date": "2026-11-22",
+   "url": "https://www.cs.cmu.edu/learn/",
+   "liked": true,
+   "memo": "기억",
+   "private": false
+  },
+  {
+   "date": "2026-11-24",
+   "url": "https://www.linkedin.com/posts/duckjungkim_%ED%81%B4%EB%A1%9C%EB%93%9C%EC%99%80-%ED%95%A8%EA%BB%98-pi-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%95%98%EA%B8%B0-%EA%B8%B0%EC%A1%B4%EC%97%90-pi%EB%8A%94-%EC%BB%A8%EC%84%A4%ED%84%B4%ED%8A%B8%EB%82%98-%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A0%84%EB%AC%B8%EA%B0%80%EC%9D%98-activity-7523028122372567040-PbZy",
+   "liked": true,
+   "memo": "직접 저장",
+   "private": false
+  },
+  {
+   "date": "2026-11-24",
+   "url": "https://www.linkedin.com/posts/duckjungkim_github-morlutorea-reverse-engineer-anything-activity-7523646340367568896--MQ6",
+   "liked": true,
+   "memo": "직접 저장",
+   "private": false
+  },
+  {
+   "date": "2026-11-24",
+   "url": "https://www.chieflearningofficer.com/2026/11/23/your-facilitator-pool-is-your-largest-unmeasured-variable/",
+   "liked": true,
+   "memo": "",
+   "private": false
+  },
+  {
+   "date": "2026-11-30",
+   "url": "https://github.com/google-gemini/demolab",
+   "liked": true,
+   "memo": "직접 저장",
+   "private": false
+  },
+  {
+   "date": "2026-12-02",
+   "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+   "liked": true,
+   "memo": "기억",
+   "private": false
+  }
+ ],
+ "memos": [
+  {
+   "date": "2026-11-03",
+   "text": "Llm위키 유지 방식",
+   "private": false
+  },
+  {
+   "date": "2026-12-03",
+   "text": "주제: human insights 관련 추가 조사",
+   "private": false
+  }
+ ],
+ "experiments": [
+  {
+   "brief": "2026-10-19",
+   "date": "2026-10-19",
+   "label": "NotebookLM으로 과정 학습 도우미 만들기"
+  },
+  {
+   "brief": "2026-10-19-2",
+   "date": "2026-10-19",
+   "label": "반복 업무 하나를 AI/검토/직접으로 나누기"
+  },
+  {
+   "brief": "2026-10-20",
+   "date": "2026-10-20",
+   "label": "'정답 전에 근거부터 묻는' Claude 지침"
+  },
+  {
+   "brief": "2026-10-21",
+   "date": "2026-10-21",
+   "label": "교육 설문을 AI 차트 3개로 맡기고 검산"
+  },
+  {
+   "brief": "2026-10-22",
+   "date": "2026-10-22",
+   "label": "직무 하나를 과업 10개로 쪼개 분류"
+  },
+  {
+   "brief": "2026-10-23",
+   "date": "2026-10-23",
+   "label": "팀원 5명에게 AI 사용 익명 3문항"
+  },
+  {
+   "brief": "2026-10-24",
+   "date": "2026-10-24",
+   "label": "반복 업무 절차를 SKILL.md 한 장으로"
+  },
+  {
+   "brief": "2026-10-25",
+   "date": "2026-10-25",
+   "label": "AI로 한 일, '내 역량인가' 5문항 점검"
+  },
+  {
+   "brief": "2026-10-26",
+   "date": "2026-10-26",
+   "label": "베르신 5단계로 직무 한 장 채우기"
+  },
+  {
+   "brief": "2026-10-27",
+   "date": "2026-10-27",
+   "label": "주간 보고서를 HTML 대시보드로"
+  },
+  {
+   "brief": "2026-10-28",
+   "date": "2026-10-28",
+   "label": "로컬 AI 앱(Hob)으로 PDF 요약 비교"
+  },
+  {
+   "brief": "2026-10-28-2",
+   "date": "2026-10-28",
+   "label": "지니 4 대기 명단 + 시뮬레이션 상황 적기"
+  },
+  {
+   "brief": "2026-10-29",
+   "date": "2026-10-29",
+   "label": "학습 전이 퀴즈 게임 만들어 보기"
+  },
+  {
+   "brief": "2026-10-30",
+   "date": "2026-10-30",
+   "label": "교육 뒤 실제 적용 사례 수 세기"
+  },
+  {
+   "brief": "2026-10-31",
+   "date": "2026-10-31",
+   "label": "AI 사용자 5명 '값진 일·절약 시간' 3문항"
+  },
+  {
+   "brief": "2026-11-01",
+   "date": "2026-11-01",
+   "label": "제미나이로 옛 교육 PDF 한 장 요약"
+  },
+  {
+   "brief": "2026-11-02",
+   "date": "2026-11-02",
+   "label": "팀이 챗GPT에 시키는 일 3가지 설문"
+  },
+  {
+   "brief": "2026-11-03",
+   "date": "2026-11-03",
+   "label": "AI 사용 설문 문항 '무엇에 쓰나'로 고치기"
+  }
+ ]
 }

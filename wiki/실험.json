@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-04",
+  "date": "2026-12-04",
+  "label": "질문에 예산·조건 넣기",
+  "text": "이번 주 AI에 한 질문 하나를 시간·예산·형식 조건을 넣어 다시 물어 비교한다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-03",
   "date": "2026-12-03",
   "label": "내 프롬프트 하나 공개하기",
@@ -92,7 +106,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false
