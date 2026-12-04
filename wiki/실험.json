@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-05",
+  "date": "2026-12-05",
+  "label": "내 업무용 AI 앱 1개",
+  "text": "제미나이나 다른 AI에게 내가 자주 하는 반복 업무 하나를 처리하는 간단한 웹앱을 만들어 달라고 해 본다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-04",
   "date": "2026-12-04",
   "label": "질문에 예산·조건 넣기",
@@ -92,7 +106,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false

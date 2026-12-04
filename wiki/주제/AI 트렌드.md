@@ -1,7 +1,7 @@
 ---
 주제: AI 트렌드
-글 수: 98
-마지막 글: 2026-12-04
+글 수: 100
+마지막 글: 2026-12-05
 ---
 
 # AI 트렌드
@@ -12,6 +12,19 @@
 
 
 ## 2026년 12월
+
+### 12/05 · [구글 11월 AI 정리: 제미나이 '할 일 대행' 한국 출시](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/)
+Google 블로그 · 영어 · 이해관계: 구글 자사 발표
+- Gemini Tasks가 한국 등 6개국에서 무료로 순차 출시 중이다. 전화·결제는 미국만.
+- Google Vids는 구글 계정이면 월 3개까지 15초 영상을 무료로 만든다.
+→ 왜 중요한가: 구성원이 개인 계정으로 먼저 쓸 도구라 사내 가이드가 필요하다.
+
+### 12/05 · [오픈 웨이트 모델, 선두와 약 3~6개월 차이](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
+Sebastian Raschka 블로그 · 영어
+- 출시 시점 격차는 Kimi K3 95일, Amazon Ergo 175일이었다(AA 지수 기준).
+- 12/3 기준 중국 선두 Kimi K3.1 Pro의 격차는 93일이다.
+→ 왜 중요한가: 사내 자체 AI를 쓸지 고를 때 성능 격차가 판단 근거가 된다.
+👀 반응: HN 댓글에선 "격차가 중요하다"와 "2년 전 모델도 충분하다"가 맞섰다(HN 797점).
 
 ### 12/04 · [알리바바, 대화하며 일도 하는 음성 AI 공개](https://www.aitimes.com/news/articleView.html?idxno=218079)
 AI타임스 · 한국어 · 이해관계: 알리바바 자체 평가
