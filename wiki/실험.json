@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-06",
+  "date": "2026-12-06",
+  "label": "AI 없이 설명해 보기",
+  "text": "최근 AI로 쓴 내 문서 하나를 AI 없이 3문장으로 설명해 보고 막히는 곳을 표시한다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-05",
   "date": "2026-12-05",
   "label": "내 업무용 AI 앱 1개",
@@ -92,7 +106,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false
