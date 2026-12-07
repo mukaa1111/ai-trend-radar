@@ -5208,5 +5208,109 @@
   "area": "AI 거버넌스·윤리 교육",
   "paid": false,
   "coi": "Anthropic 자사 제품 안내, 수치는 자사 연구"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "앤트로픽, 하루 코드 병합 3만건…깃까지 교체",
+  "source": "AI타임스",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218178",
+  "lang": "ko",
+  "tags": [
+   "AI트렌드"
+  ],
+  "summary": [
+   "하루 병합이 5월 약 2,500건에서 9월 3만 건 넘게 12배 늘었다.",
+   "엔지니어 7명이 Claude로 5개월 만에 자체 버전관리 '사이언'으로 갈아탔다."
+  ],
+  "why": "일의 병목이 쓰기에서 검토로 옮겨 가는 사례다.",
+  "reaction": "",
+  "area": "",
+  "hi": "",
+  "hi_kind": "",
+  "paid": false,
+  "coi": "Anthropic 자사 발표 인용"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "에이전트에 전력투구한 5개 회사는 어떻게 일하나",
+  "source": "Luke Wroblewski 블로그(GeekNews 소개)",
+  "url": "https://www.lukew.com/ff/2173/crazy-agent-scale-companies-all-in-on-ai",
+  "lang": "en",
+  "tags": [
+   "AI트렌드"
+  ],
+  "summary": [
+   "21명으로 연 매출 1억 달러를 넘긴 Amp는 발송 전 사람이 모든 메일을 검토한다.",
+   "센트리의 에이전트는 코드 기여 1위지만, 단계 누락은 코드로 막는다."
+  ],
+  "why": "사람의 주의력이 병목이라 '무엇을 사람이 볼지' 교육이 필요하다.",
+  "reaction": "",
+  "area": "",
+  "hi": "",
+  "hi_kind": "",
+  "paid": false,
+  "coi": "투자사 행사 요약"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "켈로그 '인간-AI 파트너십' 임원과정: 판단이 중심",
+  "source": "Kellogg 임원교육",
+  "url": "https://kellogg.northwestern.edu/executive-education/individual-programs/executive-programs/hmi",
+  "lang": "en",
+  "tags": [
+   "휴먼인사이트"
+  ],
+  "summary": [
+   "5개 모듈: AI 기초, 사람 판단 영역, 신뢰 보정·과잉의존 방지, 도입 리드, 거버넌스.",
+   "코딩 없는 에이전트 실습과 도입 로드맵 캡스톤으로 도구보다 판단 틀을 가르친다."
+  ],
+  "why": "'AI에 맡길 일과 내가 쥘 결정'을 나누는 과정 설계의 참고 틀이다.",
+  "reaction": "",
+  "area": "",
+  "hi": "판단·결정",
+  "hi_kind": "과정",
+  "paid": false,
+  "coi": "과정 판매처"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "AI 워크슬롭: 내 속도가 남의 일거리가 된다",
+  "source": "Knowledge at Wharton",
+  "url": "https://knowledge.wharton.upenn.edu/article/ai-workslop-when-productivity-becomes-someone-elses-problem/",
+  "lang": "en",
+  "tags": [
+   "학습변화관리"
+  ],
+  "summary": [
+   "25장 덱은 20분에 나왔지만 팀이 확인에 2시간을 썼다. 2025 조사에서 사무직 40%가 한 달 안에 받았다.",
+   "해법: 보내는 속도 대신 읽기·검증·재작업 전체 시간을 재라고 한다."
+  ],
+  "why": "AI 교육 성과를 생산 속도가 아닌 전체 노력으로 재야 한다.",
+  "reaction": "",
+  "area": "",
+  "hi": "",
+  "hi_kind": "",
+  "paid": false,
+  "coi": ""
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Claude가 2분 주행 소음으로 차 고장을 맞혔다",
+  "source": "AI타임스",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218195",
+  "lang": "ko",
+  "tags": [
+   "기술화제"
+  ],
+  "summary": [
+   "레딧 사용자가 녹음을 올리자 Claude가 18분 분석 끝에 뒷바퀴 베어링을 지목했고 정비사도 같았다고 한다."
+  ],
+  "why": "전문가 진단이 쉬워져도 검증은 사람 몫이다(1건, 자기 보고).",
+  "reaction": "",
+  "area": "",
+  "hi": "",
+  "hi_kind": "",
+  "paid": false,
+  "coi": ""
  }
 ]
