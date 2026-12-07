@@ -71,7 +71,7 @@
   .meta { font-size: 13px; color: var(--muted); margin-bottom: 8px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
   .tag { font-size: 12px; padding: 2px 8px; border-radius: 999px; color: #fff; }
   .t-AI트렌드 { background: var(--tag-trend); } .t-탐색주제 { background: var(--tag-explore); } .t-work_redesign { background: var(--tag-work); } .t-해볼것 { background: var(--tag-try); }
-  .t-학습변화관리 { background: var(--tag-learn); } .t-기술화제 { background: var(--tag-tech); } .t-더보기 { background: var(--tag-more); }
+  .t-학습변화관리 { background: var(--tag-learn); } .t-휴먼인사이트 { background: #c2410c; } .t-기술화제 { background: var(--tag-tech); } .t-더보기 { background: var(--tag-more); }
   .paid { color: var(--accent); font-weight: 600; }
   .item ul { margin: 0 0 8px; padding-left: 18px; font-size: 15px; }
   .item li { margin: 2px 0; }
@@ -116,12 +116,13 @@
 <script>
 (function () {
   var TAGS = [
-    ["all", "전체"], ["liked", "⭐ 내 반응"], ["AI트렌드", "AI 트렌드"], ["학습변화관리", "학습·변화관리"], ["탐색주제", "탐색 주제"],
+    ["all", "전체"], ["liked", "⭐ 내 반응"], ["AI트렌드", "AI 트렌드"], ["휴먼인사이트", "Human Insight"], ["학습변화관리", "학습·변화관리"], ["탐색주제", "탐색 주제"],
     ["work_redesign", "work redesign"], ["해볼것", "해볼 것"], ["기술화제", "기술 화제"], ["더보기", "더 보기"]
   ];
-  // 주제 12개 — scripts/build_wiki.py 의 TOPICS 와 같은 순서·같은 분류 규칙
+  // 주제 13개 — scripts/build_wiki.py 의 TOPICS 와 같은 순서·같은 분류 규칙
   var TOPICS = [
     ["AI 트렌드", "새 모델·기능·에이전트·도구·서비스 출시와 \"그래서 내가 뭘 해 볼 수 있나\"."],
+    ["Human Insight", "AI 시대에 사람만의 가치로 남는 역량: 판단·문제정의·분석적 사고·비판적 사고·협업·소통, AI 위임·감독. 외부 과정 사례와 연구."],
     ["학습·변화관리", "AI/AX 시대의 성인학습·변화관리: 리스킬링, 학습 전이, 저항과 수용, 리더십, 조직문화, 측정."],
     ["기술 화제", "AI 때문에 \"예전엔 전문가만 하던 일\"이 갑자기 쉬워진 기술 현상."],
     ["Work redesign", "AI를 넣어 직무·역할·팀을 다시 짜는 방법론과 사례."],
@@ -159,6 +160,7 @@
     if (area) { var a = /^work[ _]redesign$/i.test(area) ? "Work redesign" : area; if (TOPIC_NAMES.indexOf(a) >= 0) out.push(a); }
     if (tags.indexOf("work_redesign") >= 0) out.push("Work redesign");
     if (tags.indexOf("AI트렌드") >= 0 || tags.indexOf("해볼것") >= 0 || tags.indexOf("더보기") >= 0) out.push("AI 트렌드");
+    if (tags.indexOf("휴먼인사이트") >= 0) out.push("Human Insight");
     if (tags.indexOf("학습변화관리") >= 0) out.push("학습·변화관리");
     if (tags.indexOf("기술화제") >= 0) out.push("기술 화제");
     if (tags.indexOf("탐색주제") >= 0 && !out.length) out.push("학습·변화관리");

@@ -18,6 +18,7 @@ AUTO_NOTE = "> 이 페이지는 `scripts/build_wiki.py`가 자동으로 그립�
 
 TOPICS = OrderedDict([
     ("AI 트렌드", "새 모델·기능·에이전트·도구·서비스 출시와 \"그래서 내가 뭘 해 볼 수 있나\". 얼리어답터 반응 포함."),
+    ("Human Insight", "AI 시대에 사람만의 가치로 남는 역량: 판단·문제정의·분석적 사고·비판적 사고·협업·소통, AI 위임·감독. 외부 과정 사례와 연구."),
     ("학습·변화관리", "AI/AX 시대의 성인학습·변화관리: 리스킬링, 학습 전이, 저항과 수용, 리더십, 조직문화, AI 리터러시, 측정."),
     ("기술 화제", "AI 때문에 \"예전엔 전문가만 하던 일\"이 갑자기 쉬워진 기술 현상. 일·학습·조직에 뜻하는 것."),
     ("Work redesign", "AI를 넣어 직무·역할·팀을 다시 짜는 방법론과 사례."),
@@ -59,6 +60,8 @@ def topics_of(item):
         out.append("Work redesign")
     if tags & {"AI트렌드", "해볼것", "더보기"}:
         out.append("AI 트렌드")
+    if "휴먼인사이트" in tags:
+        out.append("Human Insight")
     if "학습변화관리" in tags:
         out.append("학습·변화관리")
     if "기술화제" in tags:

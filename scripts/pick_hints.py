@@ -15,7 +15,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KST = timezone(timedelta(hours=9))
 AREAS = ["Work redesign", "스킬 기반 조직", "학습 방식의 변화", "리더·관리자", "측정",
          "AI 거버넌스·윤리 교육", "신입·주니어 육성", "조직문화·심리적 안전감", "HR 자체의 AX"]
-TAG_LABEL = {"AI트렌드": "AI 트렌드", "학습변화관리": "학습·변화관리", "탐색주제": "탐색 주제", "해볼것": "해볼 것",
+# Human Insight 세부 주제 (docs/INTERESTS.md 'Human Insight' 절과 같은 순서) — 2026-12-07 추가
+HI_THEMES = ["판단·결정", "문제정의", "분석적 사고", "비판적 사고·AI 결과 검증", "창의성·질문하는 힘",
+             "협업·조율·합의", "공감·소통·설득", "위임 판단·AI 감독", "생각하는 힘 지키기", "안목(취향)",
+             "메타인지·학습민첩성"]
+TAG_LABEL = {"AI트렌드": "AI 트렌드", "휴먼인사이트": "Human Insight", "학습변화관리": "학습·변화관리", "탐색주제": "탐색 주제", "해볼것": "해볼 것",
              "기술화제": "기술 화제", "work_redesign": "work redesign", "더보기": "더 보기"}
 
 
@@ -109,6 +113,33 @@ def main():
     print("\n[3. 탐색 영역]")
     print("  최근 7일 다룸: %s" % (", ".join("%s(%d)" % kv for kv in used.items()) or "없음"))
     print("  오늘 후보(오래 안 다룬 순): %s" % (", ".join("%s[%s]" % (a, short(last[a]) if a in last else "처음") for a in unused) or "전부 다룸 → 가장 오래된 영역"))
+
+    # 4) 번갈아 자리 — 학습·변화관리와 탐색 주제를 하루씩 (2026-12-07부터)
+    def last_date(tag):
+        ds = [it.get("date", "")[:10] for it in items if tag in (it.get("tags") or [])]
+        return max(ds) if ds else ""
+    l_learn, l_expl = last_date("학습변화관리"), last_date("탐색주제")
+    turn = "학습·변화관리" if l_learn <= l_expl else "탐색 주제"
+    print("\n[4. 번갈아 자리]")
+    print("  마지막 학습·변화관리 %s · 마지막 탐색 %s → 오늘은 【%s】 1건%s" % (
+        short(l_learn) if l_learn else "없음", short(l_expl) if l_expl else "없음", turn,
+        " (위 3번 '오늘 후보' 맨 앞 영역에서)" if turn == "탐색 주제" else " (3번 탐색 후보는 오늘 쓰지 않음)"))
+
+    # 5) Human Insight — 매일 1건, 세부 주제 돌려 쓰기 + 외부 과정/연구 균형
+    hi_items = [it for it in items if "휴먼인사이트" in (it.get("tags") or [])]
+    hi_last = {}
+    for it in hi_items:
+        t = it.get("hi") or ""
+        if t:
+            hi_last[t] = max(hi_last.get(t, ""), it.get("date", ""))
+    order = sorted(HI_THEMES, key=lambda t: hi_last.get(t, ""))   # 안 다룬 주제(빈 값)가 맨 앞
+    hi_recent = [it for it in hi_items if d(it.get("date")) and d(it["date"]) >= today - timedelta(days=7)]
+    n_course = sum(1 for it in hi_recent if (it.get("hi_kind") or "") == "과정")
+    print("\n[5. Human Insight — 매일 1건]")
+    print("  오늘 세부 주제 후보(오래 안 다룬 순): %s" % ", ".join(
+        "%s[%s]" % (t, short(hi_last[t]) if t in hi_last else "처음") for t in order[:5]))
+    print("  최근 7일 HI %d건 중 외부 과정 %d건 → %s" % (len(hi_recent), n_course,
+          "오늘은 외부 과정 사례를 먼저 찾는다" if n_course < 2 else "과정·연구 어느 쪽이든 좋은 글로"))
 
 
 if __name__ == "__main__":

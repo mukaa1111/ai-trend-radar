@@ -63,7 +63,7 @@
 매일 아래 키워드로 웹 검색을 3~5개 하고, 최근 7일 안의 글만 봅니다.
 - "AI upskilling reskilling survey 2026", "AI change management case study", "AI literacy training results"
 - "생성형 AI 조직 변화관리 사례", "AI 리터러시 교육 사례 기업", "AX 교육 사례"
-- 오늘의 탐색 영역 이름으로 2개 (예: "skills-based organization AI case", "AI 신입 육성 사례")
+- 오늘의 탐색 영역 이름으로 2개 (탐색 차례인 날만. Human Insight는 H절 검색어로 매일 2~3개) (예: "skills-based organization AI case", "AI 신입 육성 사례")
 - 새 모델·기능이 나온 날: "<모델명> for HR / L&D / training" (그래서 뭘 해 볼까)
 
 ## F. 요즘 기술 화제 (브리프 맨 아래 "기술 화제 1건" 코너용)
@@ -89,6 +89,27 @@
 
 새 서비스·반응 보완 검색 (최근 7일, 2~3개): "<서비스명> 후기", "<서비스명> review early adopters",
 "새로 나온 AI 서비스 써봤다", "AI 에이전트 앱 후기" (예: 피클 → "피클 AI 에이전트 후기")
+
+## H. Human Insight (매일 1건 자리, 2026-12-07 추가)
+외부 과정 사례와 연구·트렌드를 반반쯤. 주소는 2026-12-07 PC에서 시험(○ 열림 / × 403).
+| 이름 | 주소 | 언어 | 메모 | 방법 |
+|---|---|---|---|---|
+| Knowledge at Wharton | https://knowledge.wharton.upenn.edu/feed/ | 영 | 판단·의사결정·리더십 연구 요약. RSS ○. 금융·마케팅 글은 제목으로 거른다 | 매일 |
+| Behavioral Scientist | https://behavioralscientist.org/feed/ | 영 | 판단·결정·편향 연구를 쉽게 쓴 글. RSS ○. 새 글이 드묾 | 월요일 |
+| IDEO U 블로그 | https://www.ideou.com/blogs/inspiration.atom | 영 | 문제정의·창의성·디자인씽킹 과정을 파는 곳 — 자사 과정 홍보 표시. RSS ○ | 월요일 |
+| HBS Working Knowledge | https://www.library.hbs.edu/working-knowledge | 영 | 하버드 경영대 연구 요약. 목록 페이지 ○ | 월요일 |
+| Stanford d.school | https://dschool.stanford.edu/ | 영 | 문제정의·디자인씽킹 교육 방식. 새 과정·자료 소식 | 월요일 |
+| INSEAD Knowledge | knowledge.insead.edu | 영 | 직접 접속 403 → `site:knowledge.insead.edu judgment OR decision AI` 검색 | 검색 |
+| CCL (Center for Creative Leadership) | ccl.org | 영 | 리더십 연구소, 협업·소통 연구와 과정. 직접 접속 403 → `site:ccl.org AI human skills` 검색 | 검색 |
+| Harvard Business Publishing (기업교육) | harvardbusiness.org | 영 | 기업교육 과정 판매사 — 표시. 직접 접속 403 → `site:harvardbusiness.org AI judgment` 검색 | 검색 |
+| MIT Sloan 임원과정 | executive.mit.edu | 영 | 새 임원과정 구성 확인용. `site:executive.mit.edu AI decision` 검색 | 검색 |
+| WEF (세계경제포럼) | weforum.org | 영 | Future of Jobs 역량 순위(분석적 사고·창의적 사고 등). `site:weforum.org skills AI human` 검색 | 검색 |
+| DBR (동아비즈니스리뷰) | dbr.donga.com | 한 | 국내 경영 아티클, 판단·협업·리더십. `site:dbr.donga.com AI 판단` 검색 | 검색 |
+| MIT SMR · HBR · One Useful Thing · Josh Bersin | (B·C절) | 영 | 이미 매일 보는 곳. 판단·협업·인간 역량 글이 자주 나온다 | (B·C와 같음) |
+
+Human Insight 보완 검색 (최근 7일, 2~3개. 오늘의 HI 세부 주제로):
+- 외부 과정: "<주제> executive education AI 2026", "critical thinking course AI era", "problem framing course", "human skills program AI company", "판단력 교육 과정 AI", "메타스킬 교육 사례"
+- 연구·트렌드: "AI critical thinking study", "cognitive offloading AI research", "human judgment AI delegation", "analytical thinking skills AI demand", "taste AI era", "AI 시대 인간 고유 역량"
 
 ## 나중에 검토할 후보 (지금은 안 씀)
 - Latent Space, Every (Dan Shipper) — 개발자·빌더 성향이 강함
