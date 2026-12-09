@@ -34,7 +34,7 @@
 | HBR — AI & 일 | https://hbr.org/topic/subject/ai-and-machine-learning | 영 | 공개 요약까지만. 유료 벽 표시 | 매일 |
 | Stanford HAI | https://hai.stanford.edu/news | 영 | 연구·정책, AI Index (RSS는 비어 있어 이 주소 그대로) | 매일 |
 | Charter (Work) | https://www.charterworks.com/feed/ | 영 | AI와 일의 재설계 뉴스레터 | 매일 |
-| McKinsey Insights | https://www.mckinsey.com/insights/rss | 영 | 전체 글 RSS. 조직·인재·AI 글만 제목으로 고른다. 자문업 표시 | 월요일 |
+| McKinsey Insights | https://www.mckinsey.com/insights/rss | 영 | 전체 글 RSS(날짜 있음). 조직·인재·리더십·AI 글만 제목으로 고른다. 자문업 표시. 2026-12-09 매일로 올림 | 매일 |
 | Microsoft WorkLab / Work Trend Index | https://www.microsoft.com/en-us/worklab | 영 | 일하는 방식 조사. MS 자사 자료 표시. 목록에 날짜가 없어 개별 글을 열어 확인 | 월요일 |
 | Anthropic Economic Index | https://www.anthropic.com/economic-index | 영 | 실제 AI 사용 데이터로 본 업무 변화. 갱신이 드묾 | 월요일 |
 
@@ -90,7 +90,7 @@
 새 서비스·반응 보완 검색 (최근 7일, 2~3개): "<서비스명> 후기", "<서비스명> review early adopters",
 "새로 나온 AI 서비스 써봤다", "AI 에이전트 앱 후기" (예: 피클 → "피클 AI 에이전트 후기")
 
-## H. Human Insight (매일 1건 자리, 2026-12-07 추가)
+## H. Human Insight (매일 2건 자리, 2026-12-07 추가)
 외부 과정 사례와 연구·트렌드를 반반쯤. 주소는 2026-12-07 PC에서 시험(○ 열림 / × 403).
 | 이름 | 주소 | 언어 | 메모 | 방법 |
 |---|---|---|---|---|
@@ -110,6 +110,29 @@
 Human Insight 보완 검색 (최근 7일, 2~3개. 오늘의 HI 세부 주제로):
 - 외부 과정: "<주제> executive education AI 2026", "critical thinking course AI era", "problem framing course", "human skills program AI company", "판단력 교육 과정 AI", "메타스킬 교육 사례"
 - 연구·트렌드: "AI critical thinking study", "cognitive offloading AI research", "human judgment AI delegation", "analytical thinking skills AI demand", "taste AI era", "AI 시대 인간 고유 역량"
+
+## I. 컨설팅사 · 국내 연구소 (최신 연구·조사, 2026-12-09 추가)
+Human Insight 연구 1건과 학습·변화관리 자리의 재료. 컨설팅사 글은 모두 "이해관계: 자문업" 표시, 조사 방법(대상·인원)이 적힌 보고서를 우선한다. 주소는 2026-12-09 PC에서 시험.
+McKinsey(B절, 매일)·Deloitte Human Capital·Gartner(C절)·HBR·MIT SMR(B절, 매일)도 같은 용도로 본다.
+| 이름 | 주소 | 언어 | 메모 | 방법 |
+|---|---|---|---|---|
+| BCG Publications | bcg.com | 영 | 전략 컨설팅. AI와 일·인재 대형 조사("AI at Work" 등). 직접 접속 403 → `site:bcg.com AI workforce OR skills OR leadership` 검색 | 검색 |
+| Bain Insights | https://www.bain.com/insights/ | 영 | 전략 컨설팅. 조직·리더십·AI 도입. 목록 페이지 열림 | 월요일 |
+| Accenture Insights | https://www.accenture.com/us-en/insights | 영 | AI와 인력·리스킬링 조사. 목록 페이지 열림 | 월요일 |
+| PwC | pwc.com | 영 | 회계법인. "AI Jobs Barometer"·"Hopes and Fears" 직원 조사. 직접 접속 403 → `site:pwc.com AI workforce survey` 검색 | 검색 |
+| EY Workforce | https://www.ey.com/en_gl/insights/workforce | 영 | 회계법인. 직원·리더 조사(Work Reimagined 등). 열림 | 월요일 |
+| KPMG | kpmg.com | 영 | 회계법인. CEO·직원 AI 신뢰 조사. 글로벌 목록 주소는 404 → `site:kpmg.com AI workforce trust survey` 검색 | 검색 |
+| Korn Ferry Insights | https://www.kornferry.com/insights | 영 | HR·리더십 컨설팅. 리더 역량·판단력·조직 연구. 열림 | 월요일 |
+| Mercer Insights | https://www.mercer.com/insights/ | 영 | HR 컨설팅. Global Talent Trends 조사. 열림 | 월요일 |
+| DDI Research | https://www.ddi.com/research | 영 | 리더십 개발 전문. Global Leadership Forecast(리더 역량·판단·코칭). 열림. 블로그 https://www.ddi.com/blog 도 같이 | 월요일 |
+| 딜로이트 인사이트 한국 | deloitte.com/kr | 한 | 딜로이트 보고서 한국어판·국내 조사. 옛 주소 404 → `딜로이트 인사이트 AI 인재` 검색 | 검색 |
+| 삼정KPMG 인사이트 | https://kpmg.com/kr/ko/home/insights.html | 한 | 국내 산업·조직·AI 보고서. 열림 | 월요일 |
+| PwC 삼일 인사이트 | pwc.com/kr | 한 | 국내 보고서. 직접 접속 403 → `삼일PwC AI 보고서 인재` 검색 | 검색 |
+| LG경영연구원 | https://www.lgbr.co.kr/ | 한 | 국내 기업 연구소. 조직·리더십·AI와 일. 열림 | 월요일 |
+
+컨설팅·국내 연구소 보완 검색 (최근 14일, 2개. 오늘의 HI 세부 주제로):
+- "<주제> survey report 2026 McKinsey OR BCG OR Deloitte OR PwC", "leadership skills AI report Korn Ferry OR DDI OR Mercer"
+- "AI 시대 리더십 보고서 2026", "<주제> 인재 보고서 컨설팅"
 
 ## 나중에 검토할 후보 (지금은 안 씀)
 - Latent Space, Every (Dan Shipper) — 개발자·빌더 성향이 강함

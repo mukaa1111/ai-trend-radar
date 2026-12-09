@@ -125,7 +125,7 @@ def main():
         short(l_learn) if l_learn else "없음", short(l_expl) if l_expl else "없음", turn,
         " (위 3번 '오늘 후보' 맨 앞 영역에서)" if turn == "탐색 주제" else " (3번 탐색 후보는 오늘 쓰지 않음)"))
 
-    # 5) Human Insight — 매일 1건, 세부 주제 돌려 쓰기 + 외부 과정/연구 균형
+    # 5) Human Insight — 매일 2건(외부 과정 1 + 연구 1), 세부 주제 돌려 쓰기
     hi_items = [it for it in items if "휴먼인사이트" in (it.get("tags") or [])]
     hi_last = {}
     for it in hi_items:
@@ -135,11 +135,12 @@ def main():
     order = sorted(HI_THEMES, key=lambda t: hi_last.get(t, ""))   # 안 다룬 주제(빈 값)가 맨 앞
     hi_recent = [it for it in hi_items if d(it.get("date")) and d(it["date"]) >= today - timedelta(days=7)]
     n_course = sum(1 for it in hi_recent if (it.get("hi_kind") or "") == "과정")
-    print("\n[5. Human Insight — 매일 1건]")
+    print("\n[5. Human Insight — 매일 2건: 외부 과정 1 + 연구 1]")
     print("  오늘 세부 주제 후보(오래 안 다룬 순): %s" % ", ".join(
         "%s[%s]" % (t, short(hi_last[t]) if t in hi_last else "처음") for t in order[:5]))
-    print("  최근 7일 HI %d건 중 외부 과정 %d건 → %s" % (len(hi_recent), n_course,
-          "오늘은 외부 과정 사례를 먼저 찾는다" if n_course < 2 else "과정·연구 어느 쪽이든 좋은 글로"))
+    print("  → 앞의 두 주제에서 하나는 외부 과정, 하나는 연구로 (서로 다른 주제)")
+    print("  최근 7일 HI %d건 중 외부 과정 %d건%s" % (len(hi_recent), n_course,
+          " → 과정이 모자라다. 오늘은 외부 과정을 꼭 찾는다" if n_course < max(1, len(hi_recent) // 2) else ""))
 
 
 if __name__ == "__main__":
