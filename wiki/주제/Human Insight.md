@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 2
-마지막 글: 2026-12-09
+글 수: 4
+마지막 글: 2026-12-10
 ---
 
 # Human Insight
@@ -12,6 +12,18 @@
 
 
 ## 2026년 12월
+
+### 12/10 · [인디애나대 켈리: AI와 함께 결정하는 '비판적 사고' 과정](https://kelley.iu.edu/executive-education/professional-development/leading-with-ai/ai-critical-thinking/index.html)
+Kelley 경영대학원 임원교육 · 영어 · 이해관계: 과정 판매처
+- 온라인 4주(수요일 90분)·대면 하루, 995달러. 선택 과제를 하면 디지털 배지를 받는다.
+- 목적·질문·가정·증거·추론·결론 6단계 틀로 결정하고, AI를 사전 부검·반론 상대로 쓴다.
+→ 왜 중요한가: 판단력을 '6단계 틀 + AI 반박 도구'로 쪼갠 과정 설계 참고안이다.
+
+### 12/10 · [갤럽·루미나: 채용 담당자는 AI 도구보다 비판적 사고를 찾는다](https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx)
+Gallup · 영어 · 이해관계: 루미나재단 공동 조사
+- 미국 채용 담당자 2,500명: 의사소통 83%, 비판적 사고 68%, AI 도구 활용은 30%로 꼴찌.
+- 신입에게서 가장 찾기 어려운 것이 비판적 사고(48%). 3분의 2는 AI로 요구 역량이 바뀌었다고 답했다.
+→ 왜 중요한가: AI 도구 교육보다 비판적 사고 훈련이 더 급하다는 외부 근거다.
 
 ### 12/09 · [MIT 슬론 '질문이 답이다': AI와 문제를 다시 세우는 2일 과정](https://executive.mit.edu/questions-are-the-answer.html)
 MIT Sloan 임원교육 · 영어 · 이해관계: 과정 판매처

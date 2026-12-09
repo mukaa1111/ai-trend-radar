@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-10",
+  "date": "2026-12-10",
+  "label": "AI로 결정 사전 부검",
+  "text": "곧 내릴 결정 하나를 AI에 넣고 \"1년 뒤 실패했다면 이유 5가지\"를 물어 본다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-09",
   "date": "2026-12-09",
   "label": "나노 바나나 3로 슬라이드 그림 고치기",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false
