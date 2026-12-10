@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-11",
+  "date": "2026-12-11",
+  "label": "맡길 일 3개 점수 매기기",
+  "text": "이번 주 AI에 맡길 일 3개를 시간·성공 가능성·검증 시간으로 1~5점 매겨 순서를 정한다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-10",
   "date": "2026-12-10",
   "label": "AI로 결정 사전 부검",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false

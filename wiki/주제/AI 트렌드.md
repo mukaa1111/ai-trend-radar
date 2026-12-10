@@ -1,7 +1,7 @@
 ---
 주제: AI 트렌드
-글 수: 108
-마지막 글: 2026-12-10
+글 수: 109
+마지막 글: 2026-12-11
 ---
 
 # AI 트렌드
@@ -12,6 +12,12 @@
 
 
 ## 2026년 12월
+
+### 12/11 · [클로드 '익스플로어': 동료가 만든 앱을 복사해 우리 팀용으로 고친다](https://claude.com/resources/articles/explore-artifacts/)
+Anthropic 도움말 · 영어 · 이해관계: Anthropic 자사 발표
+- 동료가 Claude로 만든 대시보드·계산기를 찾아 '내 것 만들기'로 복사하고, 말로 고친다.
+- 베타(웹·데스크톱). Team은 기본 켜짐, Enterprise는 관리자가 켜야 한다. 공개 페이지는 EU·UK 제외.
+→ 왜 중요한가: 한 사람의 AI 활용이 팀 자산으로 퍼지는 통로가 생겼다.
 
 ### 12/10 · [캔바 '코라': 한 줄 요청으로 슬라이드·영상까지 만든다](https://www.producthunt.com/products/canva)
 Product Hunt · 영어 · 이해관계: Canva 자사 소개

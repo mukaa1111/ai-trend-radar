@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 4
-마지막 글: 2026-12-10
+글 수: 6
+마지막 글: 2026-12-11
 ---
 
 # Human Insight
@@ -13,11 +13,24 @@
 
 ## 2026년 12월
 
+### 12/11 · [워릭 경영대학원: AI에 맡길 일과 사람이 쥘 일을 가르는 3일 과정](https://www.wbs.ac.uk/courses/executive-education/for-individuals/reinventing-work-in-the-age-of-ai/)
+Warwick Business School · 영어 · 이해관계: 과정 판매처
+- 런던 3일, 2027년 6월 21일 시작. 대상은 기능 책임자와 HR·L&D 리더. 수강료는 미정.
+- 맡길 일 구분, 업무·팀 재설계, '사람 확인'이 형식에 그치는 때를 막는 안전장치를 다룬다.
+→ 왜 중요한가: 위임 판단을 '형식적 확인 방지'까지 포함해 과정화한 사례다.
+
+### 12/11 · [몰릭: AI와 일하는 세 방식과 '무엇을 맡길까' 고르는 법](https://knowledge.wharton.upenn.edu/article/three-ways-to-work-with-ai-and-how-to-choose/)
+Knowledge at Wharton · 영어
+- 사람과 AI가 일을 나누는 방식을 센타우르·사이보그·콘저러 셋으로 나눈다.
+- AI 협상 에이전트는 지시문 차이가 결과 편차의 73%를 설명했다(Imas 등 실험). 맡길지는 소요 시간·성공 가능성·검증 시간으로 따진다.
+→ 왜 중요한가: AI에게 '일 시키는 법'을 가르칠 때 쓸 판단 틀이다.
+
 ### 12/10 · [인디애나대 켈리: AI와 함께 결정하는 '비판적 사고' 과정](https://kelley.iu.edu/executive-education/professional-development/leading-with-ai/ai-critical-thinking/index.html)
 Kelley 경영대학원 임원교육 · 영어 · 이해관계: 과정 판매처
 - 온라인 4주(수요일 90분)·대면 하루, 995달러. 선택 과제를 하면 디지털 배지를 받는다.
 - 목적·질문·가정·증거·추론·결론 6단계 틀로 결정하고, AI를 사전 부검·반론 상대로 쓴다.
 → 왜 중요한가: 판단력을 '6단계 틀 + AI 반박 도구'로 쪼갠 과정 설계 참고안이다.
+👍 내 반응 (12/10):
 
 ### 12/10 · [갤럽·루미나: 채용 담당자는 AI 도구보다 비판적 사고를 찾는다](https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx)
 Gallup · 영어 · 이해관계: 루미나재단 공동 조사
