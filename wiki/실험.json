@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-12",
+  "date": "2026-12-12",
+  "label": "AI가 일을 늘린 곳 3개 적기",
+  "text": "이번 주 내가 쓴 AI 도구 중 오히려 손이 더 간 순간 3개를 적고 이유를 한 줄씩 붙인다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-11",
   "date": "2026-12-11",
   "label": "맡길 일 3개 점수 매기기",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false

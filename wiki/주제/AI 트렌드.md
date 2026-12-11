@@ -1,7 +1,7 @@
 ---
 주제: AI 트렌드
-글 수: 109
-마지막 글: 2026-12-11
+글 수: 110
+마지막 글: 2026-12-12
 ---
 
 # AI 트렌드
@@ -12,6 +12,12 @@
 
 
 ## 2026년 12월
+
+### 12/12 · [OpenAI 'GPT-6.3 Astra' 출시: 몇 시간 이어서 일하는 모드](https://openai.com/index/introducing-gpt-6-3-astra)
+OpenAI · 영어 · 이해관계: OpenAI 자사 발표
+- ChatGPT(Plus·Pro·Business·Edu·Enterprise)와 API에 출시. 문서·앱을 넘나드는 긴 작업과 재무·법률 작업이 나아졌다.
+- Codex·API에서는 한 요청을 몇 시간(하루 넘게도) 이어 처리한다. API는 입력 $8·출력 $40(100만 토큰).
+→ 왜 중요한가: 긴 업무를 통째로 맡기는 연습을 교육에 넣을 때가 됐다.
 
 ### 12/11 · [클로드 '익스플로어': 동료가 만든 앱을 복사해 우리 팀용으로 고친다](https://claude.com/resources/articles/explore-artifacts/)
 Anthropic 도움말 · 영어 · 이해관계: Anthropic 자사 발표

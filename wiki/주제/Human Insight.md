@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 6
-마지막 글: 2026-12-11
+글 수: 8
+마지막 글: 2026-12-12
 ---
 
 # Human Insight
@@ -12,6 +12,18 @@
 
 
 ## 2026년 12월
+
+### 12/12 · [로테르담 경영대학원: 생성형 AI로 아이디어를 만드는 5주 과정](https://www.rsm.nl/education/executive-education/news/detail/15909-new-executive-education-short-course-launched-ai-for-creative-thinking/)
+RSM 경영교육 · 영어 · 이해관계: 과정 판매처
+- 온라인 2시간 라이브 5회와 과제·실습. 마지막에 AI로 만든 아이디어 포트폴리오를 낸다.
+- 대상은 제품·마케팅·사업개발 등 창의적 문제해결 직무. 수강생끼리 피드백한다.
+→ 왜 중요한가: 창의성을 '결과물 포트폴리오'로 남기는 과정 설계의 본보기다.
+
+### 12/12 · [교사가 AI를 쓰자 학생들의 학습 동기가 떨어졌다](https://knowledge.wharton.upenn.edu/article/students-lose-motivation-when-teachers-use-ai/)
+Knowledge at Wharton · 영어
+- 튀르키예 중·고교 14곳, 학생 2,816명·교사 193명을 1년 비교. AI 쓴 교사의 학생은 동기가 낮았다.
+- 평균 성적은 그대로, 실력이 낮은 교사의 학생은 성적·자신감이 크게 떨어졌다.
+→ 왜 중요한가: 강사가 AI로 만든 밋밋한 자료는 학습자 몰입을 깎을 수 있다.
 
 ### 12/11 · [워릭 경영대학원: AI에 맡길 일과 사람이 쥘 일을 가르는 3일 과정](https://www.wbs.ac.uk/courses/executive-education/for-individuals/reinventing-work-in-the-age-of-ai/)
 Warwick Business School · 영어 · 이해관계: 과정 판매처
