@@ -1,7 +1,7 @@
 ---
 주제: Work redesign
-글 수: 27
-마지막 글: 2026-12-04
+글 수: 28
+마지막 글: 2026-12-13
 ---
 
 # Work redesign
@@ -12,6 +12,12 @@
 
 
 ## 2026년 12월
+
+### 12/13 · [코딩 부트캠프에서 '일 다시 짜기' 교육으로: GA 사례](https://www.chieflearningofficer.com/2026/12/11/from-coding-boot-camps-to-workforce-transformation/)
+Chief Learning Officer · 영어 · 이해관계: GA 임원 인터뷰(자사 관점)
+- 글로벌 소비재 리더 350명이 AI 교육 뒤 자기 업무 흐름으로 해커톤을 하며 에이전트를 만들어 시험했다.
+- GA 임원은 "AI 도입 전에 워크플로부터 재설계"를 강조하나, 직원 70~80% 사용 주장은 근거가 없다.
+→ 왜 중요한가: 도구 교육 끝에 '내 업무로 다시 짜 보기'를 붙이는 설계 예다.
 
 ### 12/04 · [에이전트 중심으로 일을 다시 짜는 회사들](https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents)
 HBR · 영어 · 이해관계: 저자 대부분 OpenAI 소속

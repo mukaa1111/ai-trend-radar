@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 8
-마지막 글: 2026-12-12
+글 수: 9
+마지막 글: 2026-12-13
 ---
 
 # Human Insight
@@ -12,6 +12,12 @@
 
 
 ## 2026년 12월
+
+### 12/13 · [한국교육과정평가원: AI 소양 교육은 사고력에 방점](https://hangyo.com/news/article.html?no=110282)
+한국교육신문 · 한국어
+- 평가원이 OECD·UNESCO 등 해외 틀을 비교해 AI 이해·협업·공존·융합 4개 영역을 제시했다.
+- 환각을 질문으로 따지는 활동 등을 예로 들며 "마지막 확인과 결정은 사람"을 원칙으로 한다. 실험 수치는 없다.
+→ 왜 중요한가: 사고력 교육을 4영역으로 쪼개 보는 국내 틀로 참고할 만하다.
 
 ### 12/12 · [로테르담 경영대학원: 생성형 AI로 아이디어를 만드는 5주 과정](https://www.rsm.nl/education/executive-education/news/detail/15909-new-executive-education-short-course-launched-ai-for-creative-thinking/)
 RSM 경영교육 · 영어 · 이해관계: 과정 판매처

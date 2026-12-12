@@ -1,7 +1,7 @@
 ---
 주제: AI 트렌드
-글 수: 110
-마지막 글: 2026-12-12
+글 수: 111
+마지막 글: 2026-12-13
 ---
 
 # AI 트렌드
@@ -12,6 +12,13 @@
 
 
 ## 2026년 12월
+
+### 12/13 · [unslop-anything: AI 티 나는 앱 화면을 찾아 고치는 스킬](https://github.com/erkamyaman/unslop-anything)
+GitHub(erkamyaman) · 영어 · 이해관계: 오픈소스(MIT)
+- 앱·웹의 어색한 UI(카드 속 카드, 반응 없는 버튼, 근거 없는 숫자)를 찾는 에이전트 스킬이다.
+- `npx unslop-anything`으로 설치. `review`는 진단만, `treat`는 수정까지 한다. Claude Code·Codex 등 지원.
+→ 왜 중요한가: AI가 만든 결과물을 '검수하는 기준'을 스킬로 만든 본보기다.
+👀 반응: GeekNews에 올라왔으나 아직 댓글 반응은 없음(11점).
 
 ### 12/12 · [OpenAI 'GPT-6.3 Astra' 출시: 몇 시간 이어서 일하는 모드](https://openai.com/index/introducing-gpt-6-3-astra)
 OpenAI · 영어 · 이해관계: OpenAI 자사 발표

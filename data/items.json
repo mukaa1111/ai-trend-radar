@@ -5689,5 +5689,68 @@
     "hi_kind": "",
     "paid": false,
     "coi": "UKG(HR 솔루션) 의뢰 조사"
+  },
+  {
+    "date": "2026-12-13",
+    "lang": "en",
+    "tags": [
+      "AI트렌드"
+    ],
+    "summary": [
+      "앱·웹의 어색한 UI(카드 속 카드, 반응 없는 버튼, 근거 없는 숫자)를 찾는 에이전트 스킬이다.",
+      "`npx unslop-anything`으로 설치. `review`는 진단만, `treat`는 수정까지 한다. Claude Code·Codex 등 지원."
+    ],
+    "why": "AI가 만든 결과물을 '검수하는 기준'을 스킬로 만든 본보기다.",
+    "reaction": "GeekNews에 올라왔으나 아직 댓글 반응은 없음(11점).",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "오픈소스(MIT)",
+    "title": "unslop-anything: AI 티 나는 앱 화면을 찾아 고치는 스킬",
+    "source": "GitHub(erkamyaman)",
+    "url": "https://github.com/erkamyaman/unslop-anything"
+  },
+  {
+    "date": "2026-12-13",
+    "lang": "ko",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "평가원이 OECD·UNESCO 등 해외 틀을 비교해 AI 이해·협업·공존·융합 4개 영역을 제시했다.",
+      "환각을 질문으로 따지는 활동 등을 예로 들며 \"마지막 확인과 결정은 사람\"을 원칙으로 한다. 실험 수치는 없다."
+    ],
+    "why": "사고력 교육을 4영역으로 쪼개 보는 국내 틀로 참고할 만하다.",
+    "reaction": "",
+    "area": "",
+    "hi": "생각하는 힘 지키기",
+    "hi_kind": "연구",
+    "paid": false,
+    "coi": "",
+    "title": "한국교육과정평가원: AI 소양 교육은 사고력에 방점",
+    "source": "한국교육신문",
+    "url": "https://hangyo.com/news/article.html?no=110282"
+  },
+  {
+    "date": "2026-12-13",
+    "lang": "en",
+    "tags": [
+      "탐색주제"
+    ],
+    "summary": [
+      "글로벌 소비재 리더 350명이 AI 교육 뒤 자기 업무 흐름으로 해커톤을 하며 에이전트를 만들어 시험했다.",
+      "GA 임원은 \"AI 도입 전에 워크플로부터 재설계\"를 강조하나, 직원 70~80% 사용 주장은 근거가 없다."
+    ],
+    "why": "도구 교육 끝에 '내 업무로 다시 짜 보기'를 붙이는 설계 예다.",
+    "reaction": "",
+    "area": "Work redesign",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "GA 임원 인터뷰(자사 관점)",
+    "title": "코딩 부트캠프에서 '일 다시 짜기' 교육으로: GA 사례",
+    "source": "Chief Learning Officer",
+    "url": "https://www.chieflearningofficer.com/2026/12/11/from-coding-boot-camps-to-workforce-transformation/"
   }
 ]

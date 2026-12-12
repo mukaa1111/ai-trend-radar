@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-13",
+  "date": "2026-12-13",
+  "label": "AI 결과 검수표 3줄",
+  "text": "최근 AI로 만든 자료 하나를 골라 \"여기가 어색하다\" 기준 3개를 적고 한 번 훑어본다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-12",
   "date": "2026-12-12",
   "label": "AI가 일을 늘린 곳 3개 적기",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false
