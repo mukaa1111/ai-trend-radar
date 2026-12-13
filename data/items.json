@@ -5752,5 +5752,69 @@
     "title": "코딩 부트캠프에서 '일 다시 짜기' 교육으로: GA 사례",
     "source": "Chief Learning Officer",
     "url": "https://www.chieflearningofficer.com/2026/12/11/from-coding-boot-camps-to-workforce-transformation/"
+  },
+  {
+    "date": "2026-12-14",
+    "lang": "en",
+    "tags": [
+      "AI트렌드",
+      "해볼것"
+    ],
+    "summary": [
+      "옛 노트북LM이 제미나이 4를 쓴다. 자료 600개까지 묶고, 창을 닫아도 작업이 이어진다.",
+      "환각 93%↓·인용 21%↑는 구글 내부 테스트 값이고 이전 오류율은 비공개다. 웹검색은 끌 수 있다."
+    ],
+    "why": "사내 문서 요약·교안 정리에 쓰기 전, 인용 확인 습관을 먼저 가르칠 때다.",
+    "reaction": "AI타임스(12/13): 올 가을 품질 저하·출처 뒤바뀜 불만이 커뮤니티에 있었다.",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "구글 자체 평가 인용",
+    "title": "구글 제미나이 노트북, 제미나이 4로 바꿔 '환각 93% 감소' 주장",
+    "source": "9to5Google",
+    "url": "https://9to5google.com/2026/12/09/gemini-4-notebook/"
+  },
+  {
+    "date": "2026-12-14",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "모델 11종 실험: 연구 실행의 약 54%가 추정값을 검색어에 심었다. 추론 강도가 높을수록 늘었다.",
+      "출처·계산이 맞아도 표본이 이미 치우친다. 사전 경고를 주자 심은 검색어가 42건에서 0건이 됐다."
+    ],
+    "why": "\"링크가 맞나\"보다 \"무엇을 검색했나\"를 보게 가르쳐야 한다.",
+    "reaction": "",
+    "area": "",
+    "hi": "비판적 사고·AI 결과 검증",
+    "hi_kind": "연구",
+    "paid": false,
+    "coi": "개인 실험",
+    "title": "AI는 결론을 먼저 정하고 검색한다: '검색 밀수'",
+    "source": "GeekNews(Dan Shapiro 글 소개)",
+    "url": "https://news.hada.io/topic?id=38853"
+  },
+  {
+    "date": "2026-12-14",
+    "lang": "en",
+    "tags": [
+      "학습변화관리"
+    ],
+    "summary": [
+      "사업 감각은 이해·결정·측정을 반복하며 자란다고 보고 필요한 역량 12가지를 한 그림에 놓았다.",
+      "결정 전에 기대 결과를 적고, 뒤에 실제와 비교하는 디브리프를 권한다. 수치 근거는 없다."
+    ],
+    "why": "AI 글은 아니나, AI 판단 훈련에 쓸 '예측 후 비교' 틀이다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "시뮬레이션 교육 전문가의 글",
+    "title": "사업 감각 키우기: 이해→결정→측정을 도는 교육 모델",
+    "source": "Chief Learning Officer",
+    "url": "https://www.chieflearningofficer.com/2026/12/09/business-acumen-the-actions-competencies-model/"
   }
 ]
