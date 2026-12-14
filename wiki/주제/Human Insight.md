@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 10
-마지막 글: 2026-12-14
+글 수: 12
+마지막 글: 2026-12-15
 ---
 
 # Human Insight
@@ -12,6 +12,18 @@
 
 
 ## 2026년 12월
+
+### 12/15 · ['AI 시대 안목' 2주 과정: 영향·취향·관점을 쌓는다](https://maven.com/devika-sarin/how-to-build-taste-in-an-ai-slop-world)
+Maven · 영어 · 이해관계: 강사가 파는 유료 과정
+- 라이브 90분 4회, 2주. 영향 지도 → 라이브러리 → 연습 → 관점 표현 순이다.
+- 2027년 1월 21일 시작, 800달러. 수료증·1:1 상담 포함, 창업자·리더 대상이다.
+→ 왜 중요한가: '좋은 것을 알아보는 힘'을 모듈로 쪼갠 구성이 참고된다.
+
+### 12/15 · [AI 쓰는 법, 실습으로 배우면 '메타인지'가 늦게 자란다](https://scale.stanford.edu/ai/repository/experiential-versus-instructional-approaches-eliciting-metacognitive-awareness-ai)
+Stanford SCALE(arXiv 소개) · 영어
+- 대학 1학년 126명을 실습형·강의형으로 나눠 2시간 수업 뒤 5주간 추적했다.
+- 직후엔 실습형이 참여·인지 지식이 높았지만 5주 뒤 수렴, 인지 조절은 실습형만 서서히 올랐다.
+→ 왜 중요한가: AI 교육은 일회성 실습보다 사후 점검까지 설계해야 한다.
 
 ### 12/14 · [AI는 결론을 먼저 정하고 검색한다: '검색 밀수'](https://news.hada.io/topic?id=38853)
 GeekNews(Dan Shapiro 글 소개) · 영어 · 이해관계: 개인 실험

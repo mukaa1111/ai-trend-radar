@@ -5816,5 +5816,111 @@
     "title": "사업 감각 키우기: 이해→결정→측정을 도는 교육 모델",
     "source": "Chief Learning Officer",
     "url": "https://www.chieflearningofficer.com/2026/12/09/business-acumen-the-actions-competencies-model/"
+  },
+  {
+    "date": "2026-12-15",
+    "lang": "ko",
+    "tags": [
+      "AI트렌드",
+      "해볼것"
+    ],
+    "summary": [
+      "대화·백그라운드 작업을 한 창에 합쳤다. Gmail·캘린더·드라이브와 연동해 아침 요약을 준다.",
+      "메시지 발송·결제 전에 승인을 묻는다. 한국은 개인 계정 18세 이상만, 사용 한도는 비공개다."
+    ],
+    "why": "구성원이 쓰기 전에 '위임 범위·승인' 기준을 먼저 정해 둘 때다.",
+    "reaction": "HN 댓글(310점): \"내 관심사를 놀랄 만큼 안다\"는 호평과 계정 정지 우려가 갈렸다.",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "구글 자체 발표",
+    "title": "구글 '제미나이 에이전트' 무료 출시, 한국 포함 4개국 먼저",
+    "source": "AI타임스",
+    "url": "https://gemini.google/overview/agent/"
+  },
+  {
+    "date": "2026-12-15",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "라이브 90분 4회, 2주. 영향 지도 → 라이브러리 → 연습 → 관점 표현 순이다.",
+      "2027년 1월 21일 시작, 800달러. 수료증·1:1 상담 포함, 창업자·리더 대상이다."
+    ],
+    "why": "'좋은 것을 알아보는 힘'을 모듈로 쪼갠 구성이 참고된다.",
+    "reaction": "",
+    "area": "",
+    "hi": "안목(취향)",
+    "hi_kind": "과정",
+    "paid": false,
+    "coi": "강사가 파는 유료 과정",
+    "title": "'AI 시대 안목' 2주 과정: 영향·취향·관점을 쌓는다",
+    "source": "Maven",
+    "url": "https://maven.com/devika-sarin/how-to-build-taste-in-an-ai-slop-world"
+  },
+  {
+    "date": "2026-12-15",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "대학 1학년 126명을 실습형·강의형으로 나눠 2시간 수업 뒤 5주간 추적했다.",
+      "직후엔 실습형이 참여·인지 지식이 높았지만 5주 뒤 수렴, 인지 조절은 실습형만 서서히 올랐다."
+    ],
+    "why": "AI 교육은 일회성 실습보다 사후 점검까지 설계해야 한다.",
+    "reaction": "",
+    "area": "",
+    "hi": "메타인지·학습민첩성",
+    "hi_kind": "연구",
+    "paid": false,
+    "coi": "",
+    "title": "AI 쓰는 법, 실습으로 배우면 '메타인지'가 늦게 자란다",
+    "source": "Stanford SCALE(arXiv 소개)",
+    "url": "https://scale.stanford.edu/ai/repository/experiential-versus-instructional-approaches-eliciting-metacognitive-awareness-ai"
+  },
+  {
+    "date": "2026-12-15",
+    "lang": "en",
+    "tags": [
+      "탐색주제"
+    ],
+    "summary": [
+      "에드먼드슨 교수와 나눈 대담. 직원은 AI 숙련을 보여야 한다는 압박과 일자리 불안을 말하기 꺼린다.",
+      "공개된 건 요약뿐이고 조사 수치는 없다."
+    ],
+    "why": "도입 교육에 '모른다고 말해도 되는 자리'를 넣을 근거가 된다.",
+    "reaction": "",
+    "area": "조직문화·심리적 안전감",
+    "hi": "",
+    "hi_kind": "",
+    "paid": true,
+    "coi": "공개 요약만 확인",
+    "title": "AI 전환을 막는 건 '말 못 하는 불안'인가",
+    "source": "HBR",
+    "url": "https://hbr.org/2026/12/is-fear-undermining-your-ai-transformation"
+  },
+  {
+    "date": "2026-12-15",
+    "lang": "en",
+    "tags": [
+      "기술화제"
+    ],
+    "summary": [
+      "게임 경험 없는 개발자가 AI 코딩 도구로 3주 만에 폴란드 소도시를 3D 월드로 만들었다.",
+      "첫 주 약 1,000명이 즐겼다."
+    ],
+    "why": "병목이 구현에서 '무엇을 만들까'로 옮겨 간다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "",
+    "title": "고향 마을을 144km² 3D 게임으로 만든 비개발자",
+    "source": "Quesma 블로그",
+    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
   }
 ]

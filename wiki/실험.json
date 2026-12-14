@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-15",
+  "date": "2026-12-15",
+  "label": "아침 브리핑 맡겨 보기",
+  "text": "제미나이 에이전트에 오늘 메일·일정 요약을 시키고 놓친 것이 있는지 대조한다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-14",
   "date": "2026-12-14",
   "label": "AI 검색어 들여다보기",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false
