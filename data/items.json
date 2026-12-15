@@ -5922,5 +5922,89 @@
     "title": "고향 마을을 144km² 3D 게임으로 만든 비개발자",
     "source": "Quesma 블로그",
     "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+  },
+  {
+    "date": "2026-12-16",
+    "lang": "ko",
+    "tags": [
+      "AI트렌드",
+      "해볼것"
+    ],
+    "summary": [
+      "첫 메시지를 보고 하이쿠·소네트·오퍼스 5.5 중 업무에 맞는 모델을 자동 고른다.",
+      "라우터 요금은 없고, 관리자는 모델별 사용량과 도입 전후 지출을 본다."
+    ],
+    "why": "구성원이 \"어떤 모델을 쓸까\" 고민하는 교육 내용이 줄어든다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "앤트로픽 자사 발표",
+    "title": "앤트로픽, 기업용 클로드에 '모델 라우터' 베타 도입",
+    "source": "AI타임스",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218465"
+  },
+  {
+    "date": "2026-12-16",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "임원 대상 14시간, 1~3일. 참가자가 실제 과제를 가져와 워크숍으로 푼다.",
+      "모듈·가격은 공개되지 않았고, 수료 시 2.0 EEU 학점이 붙는다."
+    ],
+    "why": "'자기 과제 지참형' 구성은 사내 과정 설계에 참고된다.",
+    "reaction": "",
+    "area": "",
+    "hi": "창의성·질문하는 힘",
+    "hi_kind": "과정",
+    "paid": false,
+    "coi": "과정 판매처",
+    "title": "MIT 슬로언 '질문이 답이다' 과정: 내 과제로 AI 질문법 실습",
+    "source": "MIT Sloan 임원교육",
+    "url": "https://prolearn.mit.edu/questions-are-answer-creative-approach-ai-enhanced-inquiry-insight-and-impact-1"
+  },
+  {
+    "date": "2026-12-16",
+    "lang": "en",
+    "tags": [
+      "학습변화관리"
+    ],
+    "summary": [
+      "컬처앰프: 관리자가 AI 활용 사례를 공유하면 잔류 의향 68%, 아니면 53%.",
+      "UKG 조사: 직원 절반이 AI로 업무가 늘었다 했고, Z세대 58%는 강제 사용에 퇴사를 고려한다."
+    ],
+    "why": "관리자 대상 교육에 '구체적 AI 사례 말하기'를 넣을 근거가 된다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "",
+    "title": "AI가 퇴사를 부른다: 관리자가 쓰임 사례를 말하면 잔류 늘어",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/ai-is-making-workers-quit-december-2026/877284/"
+  },
+  {
+    "date": "2026-12-16",
+    "lang": "en",
+    "tags": [
+      "기술화제"
+    ],
+    "summary": [
+      "이미지 6장을 만든 뒤 C++ 약 1,600줄로 움직임을 짜 영상으로 완성했다."
+    ],
+    "why": "영상 제작의 문턱이 '도구 숙련'에서 '요청 설계'로 이동한다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "",
+    "title": "GPT-6.3 Astra, 코드를 짜서 30초 애니메이션을 만들다",
+    "source": "Simon Willison",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
   }
 ]

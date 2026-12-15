@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-16",
+  "date": "2026-12-16",
+  "label": "모델 고르기 연습",
+  "text": "최근 AI에 던진 질문 5개를 단순·일상·복잡으로 나누고 맞는 모델을 적는다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-15",
   "date": "2026-12-15",
   "label": "아침 브리핑 맡겨 보기",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false

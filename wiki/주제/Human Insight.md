@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 12
-마지막 글: 2026-12-15
+글 수: 13
+마지막 글: 2026-12-16
 ---
 
 # Human Insight
@@ -12,6 +12,12 @@
 
 
 ## 2026년 12월
+
+### 12/16 · [MIT 슬로언 '질문이 답이다' 과정: 내 과제로 AI 질문법 실습](https://prolearn.mit.edu/questions-are-answer-creative-approach-ai-enhanced-inquiry-insight-and-impact-1)
+MIT Sloan 임원교육 · 영어 · 이해관계: 과정 판매처
+- 임원 대상 14시간, 1~3일. 참가자가 실제 과제를 가져와 워크숍으로 푼다.
+- 모듈·가격은 공개되지 않았고, 수료 시 2.0 EEU 학점이 붙는다.
+→ 왜 중요한가: '자기 과제 지참형' 구성은 사내 과정 설계에 참고된다.
 
 ### 12/15 · ['AI 시대 안목' 2주 과정: 영향·취향·관점을 쌓는다](https://maven.com/devika-sarin/how-to-build-taste-in-an-ai-slop-world)
 Maven · 영어 · 이해관계: 강사가 파는 유료 과정
