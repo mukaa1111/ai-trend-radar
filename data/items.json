@@ -6006,5 +6006,89 @@
     "title": "GPT-6.3 Astra, 코드를 짜서 30초 애니메이션을 만들다",
     "source": "Simon Willison",
     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+  },
+  {
+    "date": "2026-12-17",
+    "lang": "ko",
+    "tags": [
+      "AI트렌드"
+    ],
+    "summary": [
+      "맥 앱이 허용한 프로그램에서 클릭·입력을 대신하고, 별도 가상 화면에서 돈다.",
+      "만 18세 이상, 애플 실리콘 맥(macOS 15 이상), 영어만. 무료 사용량 한도는 미공개."
+    ],
+    "why": "반복 업무 위임 교육에 쓸 '승인 후 실행' 사례를 직접 보여 줄 수 있다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "구글 자사 발표",
+    "title": "제미나이 맥 '컴퓨터 유즈' 무료 개방, 한국 포함",
+    "source": "AI타임스",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218505"
+  },
+  {
+    "date": "2026-12-17",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "하루 8시간 대면 과정(2027.3.11, $1,195). 경력·AI 경험 무관한 관리자 대상.",
+      "5 Whys·SCAMPER·6 Thinking Hats 실습에 AI를 붙인다. 3회 온라인판은 15명 이상 단체용."
+    ],
+    "why": "기존 발상 기법에 AI를 얹는 구성이라 사내 과정에 옮기기 쉽다.",
+    "reaction": "",
+    "area": "",
+    "hi": "문제정의",
+    "hi_kind": "과정",
+    "paid": false,
+    "coi": "과정 판매처",
+    "title": "리하이 대학 'AI+문제해결': 5 Whys·브레인라이팅을 AI로",
+    "source": "Lehigh 경영대학원 임원교육",
+    "url": "https://business.lehigh.edu/executive-education/programs-for-individuals/enhancing-problem-solving-with-artificial-intelligence"
+  },
+  {
+    "date": "2026-12-17",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "AI가 아무리 똑똑해도 조언을 주고받는 데 시간·주의력이 들어, 사람이 직접 판단할 영역이 남는다.",
+      "메모·코드처럼 완성품으로 넘기는 일은 거품이 줄고, 법정·수업·진료처럼 실시간 일은 크다."
+    ],
+    "why": "'무엇을 맡기고 무엇을 쥘까' 수업의 기준틀로 쓸 수 있다.",
+    "reaction": "",
+    "area": "",
+    "hi": "판단·결정",
+    "hi_kind": "연구",
+    "paid": false,
+    "coi": "AI 기업 · 에세이, 실증 데이터 없음",
+    "title": "오픈AI 에세이 '판단의 거품': 조언에도 전달 비용이 있다",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/the-judgement-bubble"
+  },
+  {
+    "date": "2026-12-17",
+    "lang": "en",
+    "tags": [
+      "탐색주제"
+    ],
+    "summary": [
+      "제미나이·AI 모드·API 6천만 건, 151개국. 업무 활동 2천여 개 중 12%가 업무용 사용의 약 75%.",
+      "대화의 9할은 업무 외이고, 학습이 성인 대화의 약 17%로 업무보다 많다."
+    ],
+    "why": "직무를 활동 단위로 쪼개 스킬을 정의하는 데 참고할 분포다.",
+    "reaction": "",
+    "area": "스킬 기반 조직",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "구글 자사 데이터",
+    "title": "구글 6천만 건 분석: 업무 AI 사용의 4분의 3이 활동 12%에 몰린다",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
   }
 ]

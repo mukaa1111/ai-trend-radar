@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 13
-마지막 글: 2026-12-16
+글 수: 15
+마지막 글: 2026-12-17
 ---
 
 # Human Insight
@@ -12,6 +12,18 @@
 
 
 ## 2026년 12월
+
+### 12/17 · [리하이 대학 'AI+문제해결': 5 Whys·브레인라이팅을 AI로](https://business.lehigh.edu/executive-education/programs-for-individuals/enhancing-problem-solving-with-artificial-intelligence)
+Lehigh 경영대학원 임원교육 · 영어 · 이해관계: 과정 판매처
+- 하루 8시간 대면 과정(2027.3.11, $1,195). 경력·AI 경험 무관한 관리자 대상.
+- 5 Whys·SCAMPER·6 Thinking Hats 실습에 AI를 붙인다. 3회 온라인판은 15명 이상 단체용.
+→ 왜 중요한가: 기존 발상 기법에 AI를 얹는 구성이라 사내 과정에 옮기기 쉽다.
+
+### 12/17 · [오픈AI 에세이 '판단의 거품': 조언에도 전달 비용이 있다](https://openai.com/index/the-judgement-bubble)
+OpenAI · 영어 · 이해관계: AI 기업 · 에세이, 실증 데이터 없음
+- AI가 아무리 똑똑해도 조언을 주고받는 데 시간·주의력이 들어, 사람이 직접 판단할 영역이 남는다.
+- 메모·코드처럼 완성품으로 넘기는 일은 거품이 줄고, 법정·수업·진료처럼 실시간 일은 크다.
+→ 왜 중요한가: '무엇을 맡기고 무엇을 쥘까' 수업의 기준틀로 쓸 수 있다.
 
 ### 12/16 · [MIT 슬로언 '질문이 답이다' 과정: 내 과제로 AI 질문법 실습](https://prolearn.mit.edu/questions-are-answer-creative-approach-ai-enhanced-inquiry-insight-and-impact-1)
 MIT Sloan 임원교육 · 영어 · 이해관계: 과정 판매처

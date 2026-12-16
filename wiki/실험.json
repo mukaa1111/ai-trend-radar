@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-17",
+  "date": "2026-12-17",
+  "label": "5 Whys로 문제 다시 쓰기",
+  "text": "지금 맡은 과제 하나를 AI에 주고 '왜'를 5번 묻게 해 진짜 문제를 한 줄로 고쳐 쓴다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-16",
   "date": "2026-12-16",
   "label": "모델 고르기 연습",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false
