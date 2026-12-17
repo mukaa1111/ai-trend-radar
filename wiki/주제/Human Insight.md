@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 15
-마지막 글: 2026-12-17
+글 수: 17
+마지막 글: 2026-12-18
 ---
 
 # Human Insight
@@ -13,11 +13,24 @@
 
 ## 2026년 12월
 
+### 12/18 · [에모리대 '리더를 위한 데이터 분석': 분석적 사고를 기르는 온라인 과정](https://goizueta.emory.edu/executive-education/short-courses/data-analytics)
+Emory Goizueta 임원교육 · 영어 · 이해관계: 과정 판매처
+- 자기 속도로 듣는 온라인 과정. 분석 방법과 데이터 활용으로 의사결정자의 분석 사고를 기른다.
+- 2027년 2~3월부터 매달 개강. 같은 곳의 '의사결정' 과정은 3/19~20 대면(요금은 목록에 없음).
+→ 왜 중요한가: 데이터 읽기와 AI 판단 결합 과정을 설계할 때 구성 비교용이다.
+
+### 12/18 · [와튼 연구: AI 쇼핑 에이전트 추천은 입력이 조금만 바뀌어도 흔들린다](https://knowledge.wharton.upenn.edu/article/why-ai-shopping-agents-are-problematic/)
+Wharton Knowledge · 영어 · 이해관계: 대학 연구
+- AI 6종이 조건별로 200번 넘게 스마트워치 8개 중 하나를 골랐다.
+- 출처 수·순서·프롬프트 한 줄만 바꿔도 추천이 달라졌고, 객관적 최선 제품도 못 지켰다.
+→ 왜 중요한가: 에이전트에 맡긴 결과를 사람이 검증해야 하는 근거 자료로 쓸 수 있다.
+
 ### 12/17 · [리하이 대학 'AI+문제해결': 5 Whys·브레인라이팅을 AI로](https://business.lehigh.edu/executive-education/programs-for-individuals/enhancing-problem-solving-with-artificial-intelligence)
 Lehigh 경영대학원 임원교육 · 영어 · 이해관계: 과정 판매처
 - 하루 8시간 대면 과정(2027.3.11, $1,195). 경력·AI 경험 무관한 관리자 대상.
 - 5 Whys·SCAMPER·6 Thinking Hats 실습에 AI를 붙인다. 3회 온라인판은 15명 이상 단체용.
 → 왜 중요한가: 기존 발상 기법에 AI를 얹는 구성이라 사내 과정에 옮기기 쉽다.
+👍 내 반응 (12/17): 기억
 
 ### 12/17 · [오픈AI 에세이 '판단의 거품': 조언에도 전달 비용이 있다](https://openai.com/index/the-judgement-bubble)
 OpenAI · 영어 · 이해관계: AI 기업 · 에세이, 실증 데이터 없음

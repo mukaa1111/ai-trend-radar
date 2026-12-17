@@ -6090,5 +6090,90 @@
     "title": "구글 6천만 건 분석: 업무 AI 사용의 4분의 3이 활동 12%에 몰린다",
     "source": "Google",
     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+  },
+  {
+    "date": "2026-12-18",
+    "lang": "ko",
+    "tags": [
+      "AI트렌드",
+      "해볼것"
+    ],
+    "summary": [
+      "제미나이 앱 '에이전트' 탭에서 메일·캘린더로 아침 브리핑, 답장 초안, 마감 등록을 이어서 한다.",
+      "개인 계정 18세 이상·무료(한도 미공개). 한국은 업체 전화·구글 페이 결제 제외."
+    ],
+    "why": "메일 보내기 전 '허용 여부'를 묻는 구조라 위임·감독 교육의 실습 소재다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "구글 자사 발표",
+    "title": "제미나이 에이전트 한국 출시: 메일·일정 일을 계속 챙긴다",
+    "source": "Google 코리아 블로그",
+    "url": "https://blog.google/intl/ko-kr/company-news/technology/new-gemini-agent-kr/"
+  },
+  {
+    "date": "2026-12-18",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "자기 속도로 듣는 온라인 과정. 분석 방법과 데이터 활용으로 의사결정자의 분석 사고를 기른다.",
+      "2027년 2~3월부터 매달 개강. 같은 곳의 '의사결정' 과정은 3/19~20 대면(요금은 목록에 없음)."
+    ],
+    "why": "데이터 읽기와 AI 판단 결합 과정을 설계할 때 구성 비교용이다.",
+    "reaction": "",
+    "area": "",
+    "hi": "분석적 사고",
+    "hi_kind": "과정",
+    "paid": false,
+    "coi": "과정 판매처",
+    "title": "에모리대 '리더를 위한 데이터 분석': 분석적 사고를 기르는 온라인 과정",
+    "source": "Emory Goizueta 임원교육",
+    "url": "https://goizueta.emory.edu/executive-education/short-courses/data-analytics"
+  },
+  {
+    "date": "2026-12-18",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "AI 6종이 조건별로 200번 넘게 스마트워치 8개 중 하나를 골랐다.",
+      "출처 수·순서·프롬프트 한 줄만 바꿔도 추천이 달라졌고, 객관적 최선 제품도 못 지켰다."
+    ],
+    "why": "에이전트에 맡긴 결과를 사람이 검증해야 하는 근거 자료로 쓸 수 있다.",
+    "reaction": "",
+    "area": "",
+    "hi": "위임 판단·AI 감독",
+    "hi_kind": "연구",
+    "paid": false,
+    "coi": "대학 연구",
+    "title": "와튼 연구: AI 쇼핑 에이전트 추천은 입력이 조금만 바뀌어도 흔들린다",
+    "source": "Wharton Knowledge",
+    "url": "https://knowledge.wharton.upenn.edu/article/why-ai-shopping-agents-are-problematic/"
+  },
+  {
+    "date": "2026-12-18",
+    "lang": "en",
+    "tags": [
+      "학습변화관리"
+    ],
+    "summary": [
+      "미국 직원 65%가 옛 업무 습관을 버리는 게 새로 배우기보다 어렵다고 답했다(TalentLMS 2026).",
+      "37%는 AI 덕에 실제보다 유능해 보인다고 했다. 옛 절차 위에 AI만 얹는 경우가 많다."
+    ],
+    "why": "도구 교육 전에 '버릴 일'을 정하는 단계를 과정에 넣을 근거다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "기고문(저자 견해)",
+    "title": "'AI 쓰기'보다 '옛 습관 버리기'가 어렵다",
+    "source": "Chief Learning Officer",
+    "url": "https://www.chieflearningofficer.com/2026/12/16/helping-people-unlearn-old-habits-in-the-age-of-ai/"
   }
 ]
