@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-19",
+  "date": "2026-12-19",
+  "label": "AI와 협상 한 판",
+  "text": "요즘 조율이 필요한 일 하나를 AI에 상대 역할로 주고 첫 제안 두 개를 써 본다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-18",
   "date": "2026-12-18",
   "label": "일 하나 3칸 나누기",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false

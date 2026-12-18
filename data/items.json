@@ -6175,5 +6175,89 @@
     "title": "'AI 쓰기'보다 '옛 습관 버리기'가 어렵다",
     "source": "Chief Learning Officer",
     "url": "https://www.chieflearningofficer.com/2026/12/16/helping-people-unlearn-old-habits-in-the-age-of-ai/"
+  },
+  {
+    "date": "2026-12-19",
+    "lang": "ko",
+    "tags": [
+      "AI트렌드"
+    ],
+    "summary": [
+      "종합 지능 지수 55점으로 오퍼스 5.5와 동점. 작업당 비용 3.80달러(오퍼스 11.99달러).",
+      "한국 출시 '제미나이 에이전트'의 기본 모델. 환각률은 전작 8%에서 18%로 올랐다."
+    ],
+    "why": "싼 모델이 에이전트를 돌리므로 '검증 단계' 교육이 더 필요하다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "구글 발표 보도",
+    "title": "구글 '제미나이 헬륨': 오퍼스 5.5급 성능에 비용은 3분의 1",
+    "source": "AI타임스",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218629"
+  },
+  {
+    "date": "2026-12-19",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "온디맨드 6시간, 30일 안에 수료. 전략·가치 창출·영향력 등 6개 모듈, $1,750.",
+      "AI 상대와 언제든 협상 연습을 하고, AI 코칭을 받아 다시 해 볼 수 있다."
+    ],
+    "why": "'사람 대신 AI와 롤플레이'로 소통 과정을 설계할 구성 참고용이다.",
+    "reaction": "",
+    "area": "",
+    "hi": "공감·소통·설득",
+    "hi_kind": "과정",
+    "paid": false,
+    "coi": "과정 판매처",
+    "title": "MIT 슬로언 '협상 스프린트': AI 상대와 연습하는 6시간 과정",
+    "source": "MIT Sloan 임원교육",
+    "url": "https://executive.mit.edu/course/negotiation-essentials-sprint--ai-accelerated-learning/a054v00000r9v41AAA.html"
+  },
+  {
+    "date": "2026-12-19",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "직원 1,378명 조사: AI 경험이 가장 좋은 이들의 68%가 일이 덜 가치 있게 보일까 걱정(다른 이용자 42%).",
+      "절약된 시간 사용에 의견을 낼 수 있는 직원은 3분의 2 이상이 몰입, 못 내면 10명 중 3명 미만."
+    ],
+    "why": "협업 과정에 '성과를 누구 몫으로 인정하나' 합의 주제를 넣을 근거다.",
+    "reaction": "",
+    "area": "",
+    "hi": "협업·조율·합의",
+    "hi_kind": "연구",
+    "paid": false,
+    "coi": "조사업체(Perceptyx)",
+    "title": "AI를 잘 쓰는 직원일수록 '공이 AI 몫이 될까' 걱정한다",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/"
+  },
+  {
+    "date": "2026-12-19",
+    "lang": "en",
+    "tags": [
+      "탐색주제"
+    ],
+    "summary": [
+      "ADP·스탠퍼드 지표: 22~25세 고용이 AI 노출 큰 직종에서 전년 대비 4.3% 줄었다.",
+      "인과는 확인 안 됨. 일 속에서 배우던 판단력을 대체 학습 경로로 채우라고 권한다."
+    ],
+    "why": "신입 과정을 '맡기는 일'보다 '배우는 경험' 기준으로 점검할 틀이다.",
+    "reaction": "",
+    "area": "신입·주니어 육성",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "급여업체 자사 조사",
+    "title": "22~25세 고용, AI 노출 큰 직종에서 33개월째 감소",
+    "source": "ADP SPARK",
+    "url": "https://www.adp.com/spark/articles/2026/11/is-ai-changing-the-way-early-career-employees-build-experience"
   }
 ]

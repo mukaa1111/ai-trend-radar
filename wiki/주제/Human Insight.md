@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 17
-마지막 글: 2026-12-18
+글 수: 19
+마지막 글: 2026-12-19
 ---
 
 # Human Insight
@@ -12,6 +12,18 @@
 
 
 ## 2026년 12월
+
+### 12/19 · [MIT 슬로언 '협상 스프린트': AI 상대와 연습하는 6시간 과정](https://executive.mit.edu/course/negotiation-essentials-sprint--ai-accelerated-learning/a054v00000r9v41AAA.html)
+MIT Sloan 임원교육 · 영어 · 이해관계: 과정 판매처
+- 온디맨드 6시간, 30일 안에 수료. 전략·가치 창출·영향력 등 6개 모듈, $1,750.
+- AI 상대와 언제든 협상 연습을 하고, AI 코칭을 받아 다시 해 볼 수 있다.
+→ 왜 중요한가: '사람 대신 AI와 롤플레이'로 소통 과정을 설계할 구성 참고용이다.
+
+### 12/19 · [AI를 잘 쓰는 직원일수록 '공이 AI 몫이 될까' 걱정한다](https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/)
+HR Dive · 영어 · 이해관계: 조사업체(Perceptyx)
+- 직원 1,378명 조사: AI 경험이 가장 좋은 이들의 68%가 일이 덜 가치 있게 보일까 걱정(다른 이용자 42%).
+- 절약된 시간 사용에 의견을 낼 수 있는 직원은 3분의 2 이상이 몰입, 못 내면 10명 중 3명 미만.
+→ 왜 중요한가: 협업 과정에 '성과를 누구 몫으로 인정하나' 합의 주제를 넣을 근거다.
 
 ### 12/18 · [에모리대 '리더를 위한 데이터 분석': 분석적 사고를 기르는 온라인 과정](https://goizueta.emory.edu/executive-education/short-courses/data-analytics)
 Emory Goizueta 임원교육 · 영어 · 이해관계: 과정 판매처
