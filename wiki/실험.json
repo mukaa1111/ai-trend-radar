@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-20",
+  "date": "2026-12-20",
+  "label": "AI가 고른 것 나열시키기",
+  "text": "최근 AI에 맡긴 일 하나를 열어 \"네가 내린 선택을 전부 나열해\"라고 묻고 놓친 것을 표시한다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-19",
   "date": "2026-12-19",
   "label": "AI와 협상 한 판",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false

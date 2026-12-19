@@ -6259,5 +6259,90 @@
     "title": "22~25세 고용, AI 노출 큰 직종에서 33개월째 감소",
     "source": "ADP SPARK",
     "url": "https://www.adp.com/spark/articles/2026/11/is-ai-changing-the-way-early-career-employees-build-experience"
+  },
+  {
+    "date": "2026-12-20",
+    "lang": "ko",
+    "tags": [
+      "AI트렌드",
+      "해볼것"
+    ],
+    "summary": [
+      "데이터와 목표를 말로 주면 에이전트가 모델 선택·미세조정·평가까지 한다. 평균 90분 안쪽.",
+      "전문가 설정과 성능 차이 5% 미만. 아직 연구용 시제품이며 조기 이용 신청을 받는다."
+    ],
+    "why": "비개발자도 자기 업무 모델을 만드는 시대, '결과 검증' 교육이 핵심이 된다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "구글 발표 보도",
+    "title": "구글 '모델 스페셜라이저': 대화 5번으로 맞춤 AI 모델 만든다",
+    "source": "AI타임스",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218632"
+  },
+  {
+    "date": "2026-12-20",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "연구자 94명 설문: AI가 한 일을 모르겠다 43%, 정답률 45%. 자신감은 이해도와 무관했다.",
+      "에이전트는 결정의 절반 남짓만 최종 답에 밝혔고, 이의 제기는 약 6%였다."
+    ],
+    "why": "'검토했다는 느낌'과 실제 이해는 다르다. 검증 훈련 근거로 쓴다.",
+    "reaction": "",
+    "area": "",
+    "hi": "비판적 사고·AI 결과 검증",
+    "hi_kind": "연구",
+    "paid": false,
+    "coi": "자사 내부 연구",
+    "title": "오픈AI 조사: 연구자는 AI 에이전트가 내린 결정을 절반도 모른다",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/human-oversight-of-ai-research"
+  },
+  {
+    "date": "2026-12-20",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "대기업 임원 610명 조사. AI 에이전트 활용을 가르치는 곳 39%, L&D를 AI 중심으로 고치는 곳 35%.",
+      "특허변호사 133명 실험: AI로 초안은 좋아졌으나 3개월 뒤 AI 없이 나아진 쪽은 시니어뿐."
+    ],
+    "why": "결과물이 좋아도 실력이 안 느는 문제를 과정 설계의 출발점으로 삼는다.",
+    "reaction": "",
+    "area": "",
+    "hi": "생각하는 힘 지키기",
+    "hi_kind": "연구",
+    "paid": false,
+    "coi": "컨설팅사 조사",
+    "title": "베인 조사: 임원 60%는 '인간 판단력'을 찾지만, 평가하는 곳은 26%",
+    "source": "Poets&Quants(베인 조사 보도)",
+    "url": "https://poetsandquants.com/2026/12/17/bain-study-reveals-the-skills-employers-want-in-an-ai-enabled-workforce/"
+  },
+  {
+    "date": "2026-12-20",
+    "lang": "en",
+    "tags": [
+      "학습변화관리"
+    ],
+    "summary": [
+      "리더 642명 조사: 팀이 '왜'를 이해한다고 본 리더 58%. 이해가 팀 자율성의 가장 강한 예측 요인.",
+      "위임을 늘려도 효과는 없었고, 결정 경계와 판단 지원이 필요하다고 한다."
+    ],
+    "why": "변화 교육의 성과를 '이해해서 스스로 결정하는가'로 재야 한다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "교육 자문업",
+    "title": "변화를 설명해도 팀은 움직이지 못한다: '왜'를 이해시키기",
+    "source": "Chief Learning Officer(GP Strategies)",
+    "url": "https://www.chieflearningofficer.com/2026/12/15/your-leaders-explained-the-change-can-their-teams-make-the-next-move/"
   }
 ]

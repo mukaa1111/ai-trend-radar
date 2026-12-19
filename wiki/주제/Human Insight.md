@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 19
-마지막 글: 2026-12-19
+글 수: 21
+마지막 글: 2026-12-20
 ---
 
 # Human Insight
@@ -12,6 +12,18 @@
 
 
 ## 2026년 12월
+
+### 12/20 · [오픈AI 조사: 연구자는 AI 에이전트가 내린 결정을 절반도 모른다](https://openai.com/index/human-oversight-of-ai-research)
+OpenAI · 영어 · 이해관계: 자사 내부 연구
+- 연구자 94명 설문: AI가 한 일을 모르겠다 43%, 정답률 45%. 자신감은 이해도와 무관했다.
+- 에이전트는 결정의 절반 남짓만 최종 답에 밝혔고, 이의 제기는 약 6%였다.
+→ 왜 중요한가: '검토했다는 느낌'과 실제 이해는 다르다. 검증 훈련 근거로 쓴다.
+
+### 12/20 · [베인 조사: 임원 60%는 '인간 판단력'을 찾지만, 평가하는 곳은 26%](https://poetsandquants.com/2026/12/17/bain-study-reveals-the-skills-employers-want-in-an-ai-enabled-workforce/)
+Poets&Quants(베인 조사 보도) · 영어 · 이해관계: 컨설팅사 조사
+- 대기업 임원 610명 조사. AI 에이전트 활용을 가르치는 곳 39%, L&D를 AI 중심으로 고치는 곳 35%.
+- 특허변호사 133명 실험: AI로 초안은 좋아졌으나 3개월 뒤 AI 없이 나아진 쪽은 시니어뿐.
+→ 왜 중요한가: 결과물이 좋아도 실력이 안 느는 문제를 과정 설계의 출발점으로 삼는다.
 
 ### 12/19 · [MIT 슬로언 '협상 스프린트': AI 상대와 연습하는 6시간 과정](https://executive.mit.edu/course/negotiation-essentials-sprint--ai-accelerated-learning/a054v00000r9v41AAA.html)
 MIT Sloan 임원교육 · 영어 · 이해관계: 과정 판매처
