@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 21
-마지막 글: 2026-12-20
+글 수: 22
+마지막 글: 2026-12-21
 ---
 
 # Human Insight
@@ -12,6 +12,12 @@
 
 
 ## 2026년 12월
+
+### 12/21 · [카네기멜런 테퍼 'AI와 디자인씽킹': 문제정의부터 프로토타입까지 2일](https://www.cmu.edu/tepper/executive-education/individual-programs/design-thinking-ai)
+CMU Tepper 임원교육 · 영어 · 이해관계: 과정 판매처
+- 1일차 발견→정의→아이디어, 2일차 프로토타입·피드백·팀 발표. 피츠버그 2일, $3,500.
+- 관리자·기획자 대상. AI를 협업자로 두고 문제 진술문을 만드는 단계가 들어 있다.
+→ 왜 중요한가: '정의' 단계를 AI와 어떻게 나누는지 사내 과정 구성의 참고가 된다. 신규 여부는 불명.
 
 ### 12/20 · [오픈AI 조사: 연구자는 AI 에이전트가 내린 결정을 절반도 모른다](https://openai.com/index/human-oversight-of-ai-research)
 OpenAI · 영어 · 이해관계: 자사 내부 연구

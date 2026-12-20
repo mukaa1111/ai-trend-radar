@@ -6344,5 +6344,72 @@
     "title": "변화를 설명해도 팀은 움직이지 못한다: '왜'를 이해시키기",
     "source": "Chief Learning Officer(GP Strategies)",
     "url": "https://www.chieflearningofficer.com/2026/12/15/your-leaders-explained-the-change-can-their-teams-make-the-next-move/"
+  },
+  {
+    "date": "2026-12-21",
+    "lang": "en",
+    "tags": [
+      "AI트렌드",
+      "해볼것"
+    ],
+    "summary": [
+      "GPT-Live-1.2가 챗GPT 기본 음성 모델이 됐다. 카메라 영상과 폰 화면을 보며 말로 안내한다.",
+      "영상·화면 공유는 유료(Plus 이상) iOS·Android. 작은 글씨 오독, 안 한 단계를 했다고 할 수 있다."
+    ],
+    "why": "낯선 앱·서식을 보며 배우는 현장 코칭 도구로 쓸 수 있다. 오류 한계도 같이 가르친다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "자사 발표",
+    "title": "챗GPT 음성에 '보는 눈' 추가: 카메라·화면을 보며 대화한다",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "published": "2026-12-18"
+  },
+  {
+    "date": "2026-12-21",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "1일차 발견→정의→아이디어, 2일차 프로토타입·피드백·팀 발표. 피츠버그 2일, $3,500.",
+      "관리자·기획자 대상. AI를 협업자로 두고 문제 진술문을 만드는 단계가 들어 있다."
+    ],
+    "why": "'정의' 단계를 AI와 어떻게 나누는지 사내 과정 구성의 참고가 된다. 신규 여부는 불명.",
+    "reaction": "",
+    "area": "",
+    "hi": "문제정의",
+    "hi_kind": "과정",
+    "paid": false,
+    "coi": "과정 판매처",
+    "title": "카네기멜런 테퍼 'AI와 디자인씽킹': 문제정의부터 프로토타입까지 2일",
+    "source": "CMU Tepper 임원교육",
+    "url": "https://www.cmu.edu/tepper/executive-education/individual-programs/design-thinking-ai",
+    "published": ""
+  },
+  {
+    "date": "2026-12-21",
+    "lang": "en",
+    "tags": [
+      "탐색주제"
+    ],
+    "summary": [
+      "학습 전문가 800여 명 조사. 콘텐츠 제작에 AI를 쓰는 팀 87%, 평가에 쓰는 팀 18%→43%.",
+      "참여·만족도만 주로 재고, 현업 성과와의 상관은 약하다고 한다. 성공 기준 합의 부족이 걸림돌."
+    ],
+    "why": "AI 교육도 '수료율'이 아니라 업무 변화로 재는 설계가 먼저다.",
+    "reaction": "",
+    "area": "측정",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "AI 영상 업체 자사 조사",
+    "title": "L&D 팀 800여 명 조사: AI로 만들기는 빨라졌지만 성과 측정은 더디다",
+    "source": "eLearning Industry(Synthesia 글)",
+    "url": "https://elearningindustry.com/whats-stopping-ld-from-getting-more-out-of-ai",
+    "published": "2026-12-09"
   }
 ]

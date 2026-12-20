@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-21",
+  "date": "2026-12-21",
+  "label": "폰 카메라로 모르는 화면 묻기",
+  "text": "챗GPT 음성 영상 모드로 낯선 앱 화면 하나를 비추고 사용법을 물어 본다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-20",
   "date": "2026-12-20",
   "label": "AI가 고른 것 나열시키기",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false
