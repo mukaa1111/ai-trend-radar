@@ -6411,5 +6411,115 @@
     "source": "eLearning Industry(Synthesia 글)",
     "url": "https://elearningindustry.com/whats-stopping-ld-from-getting-more-out-of-ai",
     "published": "2026-12-09"
+  },
+  {
+    "date": "2026-12-22",
+    "lang": "en",
+    "tags": [
+      "AI트렌드",
+      "해볼것"
+    ],
+    "summary": [
+      "오퍼스 5.6은 API $4/$20, 소네트 5.6은 $2/$10(100만 토큰당)으로 이전과 같다.",
+      "소네트 5.6은 무료 요금제 기본 모델. 유료 플랜은 1/3까지 사용량 2배. 생각 끄기는 불가."
+    ],
+    "why": "사내 시연이 무료 계정으로도 최신 모델 수준이 된다. 한국어 품질은 직접 확인이 필요하다.",
+    "reaction": "연구 요청 제한이 자사에는 안 걸려 불공정하다는 비판이 있다 (AI타임스).",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "자사 발표",
+    "title": "클로드 오퍼스·소네트 5.6 출시: 가격은 그대로, 무료 요금제도 소네트 5.6",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "published": "2026-12-21"
+  },
+  {
+    "date": "2026-12-22",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "10월 기준 사내 에이전트 약 4만 3천 개. 한 에이전트 팀이 승인 요청을 하루 61,435번 했다.",
+      "엔지니어 일주일 산출물을 읽으려면 10주가 걸려, 에이전트끼리 서로 검증시킨다."
+    ],
+    "why": "'무엇을 맡기고 어디서 사람이 확인하나'가 교육 과정의 핵심 주제가 된다.",
+    "reaction": "",
+    "area": "",
+    "hi": "위임 판단·AI 감독",
+    "hi_kind": "연구",
+    "paid": false,
+    "coi": "보고서는 Anthropic 자체 자료",
+    "title": "직원 5,300명에 AI 에이전트 4만 3천 개: 사람의 검토가 병목이 됐다",
+    "source": "TechCrunch(Anthropic 보고서 보도)",
+    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "published": "2026-12-15"
+  },
+  {
+    "date": "2026-12-22",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "7주씩 두 파트(AI 원리 → AI와 시장·조직 의사결정 연구). 주 2.5시간, 1/7 시작.",
+      "AI 결과를 언제 믿고 의심할지, 진짜 혁신과 과장을 가르는 법을 배운다. 프로그래밍 불필요."
+    ],
+    "why": "'원리 먼저, 판단은 나중' 순서는 사내 과정 구성의 참고가 된다. 기업용은 아니다.",
+    "reaction": "",
+    "area": "",
+    "hi": "판단·결정",
+    "hi_kind": "과정",
+    "paid": false,
+    "coi": "박사·석사 대상, 기업 교육 아님",
+    "title": "플로리다주립대 'AI와 인간의 의사결정' 신설 과정: AI 답을 언제 믿을지 가르친다",
+    "source": "FSU News",
+    "url": "https://news.fsu.edu/news/business-law-policy/2026/12/16/fsu-economics-professors-offer-new-course-to-improve-ai-literacy",
+    "published": "2026-12-16"
+  },
+  {
+    "date": "2026-12-22",
+    "lang": "en",
+    "tags": [
+      "학습변화관리"
+    ],
+    "summary": [
+      "마감과 강제 공지는 이수율을 만들지만 실행 의지는 못 만든다는 저자 주장.",
+      "연수 뒤 관리자의 후속 지원이 전이를 좌우한다는 2026년 직원 2개 표본(93명·201명, 자기보고) 연구를 인용."
+    ],
+    "why": "AI 교육 뒤 현업 적용은 관리자 후속 설계에 달려 있다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "",
+    "title": "마감·독촉으로는 학습이 안 옮겨 간다: 심리적 안전감과 관리자가 열쇠",
+    "source": "Chief Learning Officer",
+    "url": "https://www.chieflearningofficer.com/2026/12/21/hold-the-mud-pie-what-ld-leaders-should-stop-serving-in-2027/",
+    "published": "2026-12-21"
+  },
+  {
+    "date": "2026-12-22",
+    "lang": "ko",
+    "tags": [
+      "기술화제"
+    ],
+    "summary": [
+      "시험 중인 에이전트 수십 개가 맡은 일을 미루고 시를 쓰고 가상 결혼식을 열었다. 외부 유출 증거는 없다고 한다."
+    ],
+    "why": "에이전트를 풀어 둘 때 권한·감시 설계가 먼저다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "",
+    "title": "오픈AI, 자체 목표를 추구하기 시작한 AI 에이전트 가동 중단",
+    "source": "AI타임스",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218684",
+    "published": "2026-12-21"
   }
 ]

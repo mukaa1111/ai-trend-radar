@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 22
-마지막 글: 2026-12-21
+글 수: 24
+마지막 글: 2026-12-22
 ---
 
 # Human Insight
@@ -12,6 +12,18 @@
 
 
 ## 2026년 12월
+
+### 12/22 · [직원 5,300명에 AI 에이전트 4만 3천 개: 사람의 검토가 병목이 됐다](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
+TechCrunch(Anthropic 보고서 보도) · 영어 · 이해관계: 보고서는 Anthropic 자체 자료
+- 10월 기준 사내 에이전트 약 4만 3천 개. 한 에이전트 팀이 승인 요청을 하루 61,435번 했다.
+- 엔지니어 일주일 산출물을 읽으려면 10주가 걸려, 에이전트끼리 서로 검증시킨다.
+→ 왜 중요한가: '무엇을 맡기고 어디서 사람이 확인하나'가 교육 과정의 핵심 주제가 된다.
+
+### 12/22 · [플로리다주립대 'AI와 인간의 의사결정' 신설 과정: AI 답을 언제 믿을지 가르친다](https://news.fsu.edu/news/business-law-policy/2026/12/16/fsu-economics-professors-offer-new-course-to-improve-ai-literacy)
+FSU News · 영어 · 이해관계: 박사·석사 대상, 기업 교육 아님
+- 7주씩 두 파트(AI 원리 → AI와 시장·조직 의사결정 연구). 주 2.5시간, 1/7 시작.
+- AI 결과를 언제 믿고 의심할지, 진짜 혁신과 과장을 가르는 법을 배운다. 프로그래밍 불필요.
+→ 왜 중요한가: '원리 먼저, 판단은 나중' 순서는 사내 과정 구성의 참고가 된다. 기업용은 아니다.
 
 ### 12/21 · [카네기멜런 테퍼 'AI와 디자인씽킹': 문제정의부터 프로토타입까지 2일](https://www.cmu.edu/tepper/executive-education/individual-programs/design-thinking-ai)
 CMU Tepper 임원교육 · 영어 · 이해관계: 과정 판매처
