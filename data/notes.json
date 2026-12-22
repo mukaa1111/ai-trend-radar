@@ -146,6 +146,20 @@
       "liked": true,
       "memo": "기억",
       "private": false
+    },
+    {
+      "date": "2026-12-22",
+      "url": "https://www.cmu.edu/tepper/executive-education/individual-programs/design-thinking-ai",
+      "liked": true,
+      "memo": "기억",
+      "private": false
+    },
+    {
+      "date": "2026-12-22",
+      "url": "https://news.fsu.edu/news/business-law-policy/2026/12/16/fsu-economics-professors-offer-new-course-to-improve-ai-literacy",
+      "liked": true,
+      "memo": "기억",
+      "private": false
     }
   ],
   "memos": [

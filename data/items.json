@@ -6521,5 +6521,70 @@
     "source": "AI타임스",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=218684",
     "published": "2026-12-21"
+  },
+  {
+    "date": "2026-12-23",
+    "lang": "ko",
+    "tags": [
+      "AI트렌드"
+    ],
+    "summary": [
+      "말·사진·스케치·CAD 파일로 설계하고 수정·물리 시뮬레이션을 거쳐 STL·3MF·STEP 파일과 조립 안내까지 받는다.",
+      "프로·맥스·울트라 사용자용 베타. 일반 대화보다 사용량이 더 든다. 안전 부품은 따로 검증해야 한다."
+    ],
+    "why": "비개발·비디자인 직군도 '말로 만드는' 실습을 교육에 넣을 수 있다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "Anthropic 자사 발표",
+    "title": "클로드, 대화만으로 3D 물체 설계: 3D 프린터 파일까지",
+    "source": "AI타임스",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218766",
+    "published": "2026-12-22"
+  },
+  {
+    "date": "2026-12-23",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "806개 직업 5,327개 업무를 AI에 시키니 일반 요청 52%는 바로 쓸 만했고, 가장 어려운 판 11%만 그랬다.",
+      "업무 시간이 62시간으로 추정된 보조금 제안서를 AI는 17분에 썼지만 몇 시간의 손질이 더 필요하다고 한다."
+    ],
+    "why": "입문 업무가 AI로 넘어가면 판단력을 기를 길이 좁아진다는 경고는 신입 육성과 맞닿는다.",
+    "reaction": "",
+    "area": "",
+    "hi": "안목(취향)",
+    "hi_kind": "연구",
+    "paid": false,
+    "coi": "개인 실험, 저자 자체 평가 포함",
+    "title": "몰릭: AI가 알아서 내린 선택이 늘수록 '전문가의 판단'이 완성도를 가른다",
+    "source": "One Useful Thing",
+    "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+    "published": "2026-12-21"
+  },
+  {
+    "date": "2026-12-23",
+    "lang": "ko",
+    "tags": [
+      "기술화제"
+    ],
+    "summary": [
+      "인기 스킬 이름을 베끼고 설치 수를 부풀린 악성 스킬이 에이전트 공유 사이트에 퍼졌다. 실제 피해는 미확인이다."
+    ],
+    "why": "스킬 설치 전 출처와 실행 지시를 확인하는 교육이 필요하다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "",
+    "title": "AI 에이전트용 가짜 스킬 9천여 개 발견",
+    "source": "AI타임스",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218761",
+    "published": "2026-12-22"
   }
 ]

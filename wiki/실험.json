@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-23",
+  "date": "2026-12-23",
+  "label": "AI가 고른 선택 3가지 적기",
+  "text": "내가 잘 아는 업무 하나를 AI에 통째로 맡기고, AI가 임의로 정한 선택 3가지를 적어 본다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-22",
   "date": "2026-12-22",
   "label": "내 업무 하나 맡김표",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false
