@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-25",
+  "date": "2026-12-25",
+  "label": "입력만 바꿔 다시 묻기",
+  "text": "AI에 같은 질문을 순서·표현만 바꿔 세 번 묻고 답이 어떻게 달라지는지 적어 본다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-24",
   "date": "2026-12-24",
   "label": "목표·기준만 주고 맡기기",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false

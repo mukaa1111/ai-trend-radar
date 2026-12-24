@@ -6651,5 +6651,70 @@
     "source": "AI타임스",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=218813",
     "published": "2026-12-23"
+  },
+  {
+    "date": "2026-12-25",
+    "lang": "en",
+    "tags": [
+      "AI트렌드"
+    ],
+    "summary": [
+      "칩 설계, GPU 커널 최적화, 3D 애니메이션, 로봇, 예측 등에 쓰이며 코덱스·API·파트너 플랫폼으로 쓴다.",
+      "초대받은 소수 기관부터 시작하고, 가격과 일반 공개 시점은 밝히지 않았다."
+    ],
+    "why": "최상위 모델이 일반 공개 전에 기업에 먼저 풀린다. 우리 교육은 한 단계 앞을 가정해야 한다.",
+    "reaction": "\"가격·자격 기준·공개 시점이 없는 '벨벳 로프'\" (StartupHub 논평)",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "자사 발표",
+    "title": "오픈AI '보이저': 최신 모델 GPT-에이다를 초대받은 기업에만 먼저 연다",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/voyager",
+    "published": "2026-12-21"
+  },
+  {
+    "date": "2026-12-25",
+    "lang": "en",
+    "tags": [
+      "탐색주제"
+    ],
+    "summary": [
+      "독일 공립기관 입문 과목 224개 중, 결과물 제작이 목표인 203개의 59%가 결과 평가를 목표로 적지 않았다.",
+      "대안: 같은 에이전트로 실습하고, 에이전트 없이 구술로 통과시키며, 목표 설정을 단계적으로 학생에게 넘긴다."
+    ],
+    "why": "AI 활용 교육을 '결과 판단·구술 확인' 중심으로 재설계할 구체안이다.",
+    "reaction": "",
+    "area": "학습 방식의 변화",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "미검증 사전공개(preprint)",
+    "title": "머신러닝 수업, '만드는 법'에서 '판단하는 법'으로: 독일 224개 과목 조사",
+    "source": "arXiv 논문(Frochte)",
+    "url": "https://arxiv.org/html/2612.28743v1",
+    "published": "2026-12-17"
+  },
+  {
+    "date": "2026-12-25",
+    "lang": "ko",
+    "tags": [
+      "기술화제"
+    ],
+    "summary": [
+      "누구나 내려받아 자기 서버에서 돌릴 수 있게 약 780GB 모델을 공개했다. 권장 사양은 고성능 GPU 8장이다."
+    ],
+    "why": "보안상 외부 전송이 어려운 회사도 자체 AI를 검토할 수 있다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "",
+    "title": "Z.ai, 7,500억 파라미터 GLM-5.4 가중치 공개",
+    "source": "GeekNews(HN 댓글 요약)",
+    "url": "https://news.hada.io/topic?id=39573",
+    "published": "2026-12-24"
   }
 ]
