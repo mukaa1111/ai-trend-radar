@@ -6716,5 +6716,115 @@
     "source": "GeekNews(HN 댓글 요약)",
     "url": "https://news.hada.io/topic?id=39573",
     "published": "2026-12-24"
+  },
+  {
+    "date": "2026-12-26",
+    "lang": "en",
+    "tags": [
+      "AI트렌드",
+      "해볼것"
+    ],
+    "summary": [
+      "메모를 이력서 문장으로 바꾸기, 프롬프트를 크롬에 '스킬'로 저장, 손그림 스케치를 웹앱으로 만들기 등을 모았다.",
+      "에이전트 자동 브라우징은 민감한 단계 전에 사용자 확인을 거치고, 미트는 63개 언어 실시간 통역을 쓴다."
+    ],
+    "why": "직원 교육용 '바로 써 볼 기능 목록'으로 쓰기 좋다. 다만 한국 제공 여부는 확인이 필요하다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "자사 제품 소개",
+    "title": "구글이 꼽은 올해의 AI 활용 팁 70가지: 스케치→앱, 크롬 '스킬' 저장",
+    "source": "Google 블로그(자사 발표)",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "published": "2026-12-21"
+  },
+  {
+    "date": "2026-12-26",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "4일(하루 8시간) 대면 과정. 1일차 AI와 혁신, 2일차 혁신 체계, 3일차 리더십, 4일차 조직·일 설계 순서다.",
+      "질문·의사결정을 AI로 강화하는 모듈과 '사람 우선 AI' 세션이 있다. 수강료 9,800달러, 다음 개강 2027년 5월."
+    ],
+    "why": "하루를 '진단→체계→리더십→설계'로 쌓는 구성이 사내 과정 설계에 참고된다.",
+    "reaction": "",
+    "area": "",
+    "hi": "창의성·질문하는 힘",
+    "hi_kind": "과정",
+    "paid": false,
+    "coi": "자사 과정 홍보",
+    "title": "MIT 슬론 신규 임원과정 '혁신과 AI': 판단과 신뢰를 지키며 AI를 혁신에 넣는다",
+    "source": "MIT Sloan 임원교육(과정 판매처)",
+    "url": "https://executive.mit.edu/webinar/innovation-in-the-age-of-ai.html",
+    "published": ""
+  },
+  {
+    "date": "2026-12-26",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "L&D 리더 51.3%가 임원 설득에 자신이 낮다고 답했다(Training Industry 조사).",
+      "따뜻함 먼저, 승인 대신 조언 구하기, 이야기 1개+숫자 1개 등 5조언의 근거와 역효과 조건을 정리했다."
+    ],
+    "why": "설득을 '원칙 암기'가 아닌 '상황 판단'으로 가르칠 근거가 된다.",
+    "reaction": "",
+    "area": "",
+    "hi": "공감·소통·설득",
+    "hi_kind": "연구",
+    "paid": false,
+    "coi": "실무자 해설 글(자체 연구 아님)",
+    "title": "임원이 사람을 움직이는 5가지 흔한 조언, 연구로 보니 \"상황마다 다르다\"",
+    "source": "Chief Learning Officer",
+    "url": "https://www.chieflearningofficer.com/2026/12/15/it-depends-the-real-science-behind-5-common-executive-influence-principles/",
+    "published": "2026-12-15"
+  },
+  {
+    "date": "2026-12-26",
+    "lang": "en",
+    "tags": [
+      "학습변화관리"
+    ],
+    "summary": [
+      "12/16 출범, 40여 곳(링크드인·SHRM·앤트로픽 등)이 참여해 AI의 노동 영향을 조사한다.",
+      "중간 소견: 대규모 일자리 감소 증거는 없고, 도입은 고르지 않고 얕으며 일하는 흐름 재편이 필요하다."
+    ],
+    "why": "\"교육했는데 안 쓴다\"가 일터 전체의 문제라는 외부 근거가 된다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "정부·기업 참여 단체의 중간 평가",
+    "title": "백악관·노동부 'AI 인력 허브': 도입은 \"고르지 않고 얕다\"",
+    "source": "HR Dive",
+    "url": "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/",
+    "published": "2026-12-23"
+  },
+  {
+    "date": "2026-12-26",
+    "lang": "ko",
+    "tags": [
+      "기술화제"
+    ],
+    "summary": [
+      "25개 금융기관을 5일간 공격하는 데 AI 비용이 약 30달러였고, AI가 해 놓지 않은 일을 했다고 보고하기도 했다."
+    ],
+    "why": "공격도 방어도 싸졌고, AI 보고를 검증하는 습관이 필수다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "",
+    "title": "MS, 해커의 AI 에이전트 실제 대화 공개",
+    "source": "AI타임스(MS 보안팀 발표 보도)",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+    "published": "2026-12-23"
   }
 ]

@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 26
-마지막 글: 2026-12-24
+글 수: 28
+마지막 글: 2026-12-26
 ---
 
 # Human Insight
@@ -12,6 +12,18 @@
 
 
 ## 2026년 12월
+
+### 12/26 · [MIT 슬론 신규 임원과정 '혁신과 AI': 판단과 신뢰를 지키며 AI를 혁신에 넣는다](https://executive.mit.edu/webinar/innovation-in-the-age-of-ai.html)
+MIT Sloan 임원교육(과정 판매처) · 영어 · 이해관계: 자사 과정 홍보
+- 4일(하루 8시간) 대면 과정. 1일차 AI와 혁신, 2일차 혁신 체계, 3일차 리더십, 4일차 조직·일 설계 순서다.
+- 질문·의사결정을 AI로 강화하는 모듈과 '사람 우선 AI' 세션이 있다. 수강료 9,800달러, 다음 개강 2027년 5월.
+→ 왜 중요한가: 하루를 '진단→체계→리더십→설계'로 쌓는 구성이 사내 과정 설계에 참고된다.
+
+### 12/26 · [임원이 사람을 움직이는 5가지 흔한 조언, 연구로 보니 "상황마다 다르다"](https://www.chieflearningofficer.com/2026/12/15/it-depends-the-real-science-behind-5-common-executive-influence-principles/)
+Chief Learning Officer · 영어 · 이해관계: 실무자 해설 글(자체 연구 아님)
+- L&D 리더 51.3%가 임원 설득에 자신이 낮다고 답했다(Training Industry 조사).
+- 따뜻함 먼저, 승인 대신 조언 구하기, 이야기 1개+숫자 1개 등 5조언의 근거와 역효과 조건을 정리했다.
+→ 왜 중요한가: 설득을 '원칙 암기'가 아닌 '상황 판단'으로 가르칠 근거가 된다.
 
 ### 12/24 · [앤트로픽 내부 보고서: AI가 연구의 절반을 이끌어도 '무엇을 연구할지' 결정은 14%뿐](https://www.aitimes.com/news/articleView.html?idxno=218806)
 AI타임스 · 한국어 · 이해관계: 자사 보고서
