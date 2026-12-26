@@ -6826,5 +6826,115 @@
     "source": "AI타임스(MS 보안팀 발표 보도)",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=218870",
     "published": "2026-12-23"
+  },
+  {
+    "date": "2026-12-27",
+    "lang": "en",
+    "tags": [
+      "AI트렌드",
+      "해볼것"
+    ],
+    "summary": [
+      "실제 사용자 세션에서 제미나이 4 네온은 오퍼스 5.5보다 요청 범위 초과 불만이 22.1% 적었다.",
+      "작업 완료는 4.8% 늘었다. 오퍼스는 테스트 실행(28% 더)·화면 완성도에서 앞섰다."
+    ],
+    "why": "AI를 고를 때 점수보다 일하는 태도가 중요하다는 근거다.",
+    "reaction": "GeekNews 댓글 — 기획은 네온, 검토는 오퍼스로 나눠 쓴다는 후기가 많다.",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "Devin 제작사 자사 발표",
+    "title": "코딩 점수는 같은데 '함께 일하기'는 다르다: 데빈이 AI 모델 둘을 실사용에서 비교",
+    "source": "Cognition 블로그",
+    "url": "https://devin.ai/blog/neon-vs-opus",
+    "published": "2026-12-17"
+  },
+  {
+    "date": "2026-12-27",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "1일 과정. 학습 민첩성의 기초를 다루고, AI로 개인·직무 적응력을 높이는 방법을 살핀다.",
+      "지속적 개선과 빠르게 바뀌는 일터의 학습 전략을 세운다. 모듈·가격·일정은 공개되지 않았다."
+    ],
+    "why": "'배우는 법을 배우기'를 하루 과정으로 쪼갠 사례로, 구체 구성은 직접 문의가 필요하다.",
+    "reaction": "",
+    "area": "",
+    "hi": "메타인지·학습민첩성",
+    "hi_kind": "과정",
+    "paid": false,
+    "coi": "자사 과정 홍보",
+    "title": "테네시대 하슬람 경영대학 '학습 민첩성' 하루 과정: AI로 적응력을 키운다",
+    "source": "UT Haslam 임원교육",
+    "url": "https://haslam.utk.edu/executive-course/leadership-strategy-programs/learning-agility-adapting-with-purpose-to-evolve-and-excel-in-uncertainty/",
+    "published": ""
+  },
+  {
+    "date": "2026-12-27",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "온라인 팩트체크 실험에서 사람은 AI 예측에 덜 반응했고, 원인은 자기 판단에 대한 과신이 더 컸다.",
+      "최적안은 AI가 확신하는 건은 자동화, 불확실한 건은 사람에게 맡기는 것이다. AI 보조의 추가 이득은 미미했다."
+    ],
+    "why": "사람-AI 협업은 '모두 같이'가 아니라 역할 분담 설계 문제임을 보여 준다.",
+    "reaction": "",
+    "area": "",
+    "hi": "협업·조율·합의",
+    "hi_kind": "연구",
+    "paid": false,
+    "coi": "심사 전 워킹페이퍼",
+    "title": "MIT 논문: 사람은 AI 예측에 덜 반응하고, 확신하는 AI 앞에서 노력을 줄인다",
+    "source": "MIT·와튼 연구진 워킹페이퍼",
+    "url": "https://economics.mit.edu/sites/default/files/inline-files/AI_Design__Sufficient_Statistics%20Dec%209%202026.pdf",
+    "published": "2026-12-09"
+  },
+  {
+    "date": "2026-12-27",
+    "lang": "en",
+    "tags": [
+      "탐색주제"
+    ],
+    "summary": [
+      "44%는 역할별 필수 AI 리터러시·위험 교육이 없다고 했고, 43%는 현업 부서에 AI 책임자가 없다.",
+      "에이전트 권한 안의 행동도 다른 시스템에 피해를 줄 수 있어, 고위험 작업엔 사람 승인이 권고됐다."
+    ],
+    "why": "교육이 '쓰는 법'에서 '권한·승인 기준' 교육으로 넓어져야 한다는 근거다.",
+    "reaction": "",
+    "area": "AI 거버넌스·윤리 교육",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "자문업 조사",
+    "title": "가트너: AI 리더 697명 중 92%가 AI를 쓰지만 공식 거버넌스는 41%뿐",
+    "source": "eSecurityPlanet(가트너 조사 2차 보도)",
+    "url": "https://www.esecurityplanet.com/artificial-intelligence/news-gartner-ai-governance-survey-agent-change-approvals/",
+    "published": "2026-12-16"
+  },
+  {
+    "date": "2026-12-27",
+    "lang": "ko",
+    "tags": [
+      "기술화제"
+    ],
+    "summary": [
+      "5주 동안 커밋 1,021건을 대부분 AI 에이전트가 썼고, 사람은 작업 선택과 최종 승인을 맡았다."
+    ],
+    "why": "병목이 만들기에서 검증으로 옮겨 가, 검증 역량이 핵심이 된다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "",
+    "title": "MS, AI 코딩 에이전트로 윈도우 사진 앱 갤러리 재구축",
+    "source": "AI타임스(MS 개발 블로그 보도)",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218877",
+    "published": "2026-12-26"
   }
 ]

@@ -1,7 +1,7 @@
 ---
 주제: AI 거버넌스·윤리 교육
-글 수: 5
-마지막 글: 2026-12-07
+글 수: 6
+마지막 글: 2026-12-27
 ---
 
 # AI 거버넌스·윤리 교육
@@ -12,6 +12,12 @@
 
 
 ## 2026년 12월
+
+### 12/27 · [가트너: AI 리더 697명 중 92%가 AI를 쓰지만 공식 거버넌스는 41%뿐](https://www.esecurityplanet.com/artificial-intelligence/news-gartner-ai-governance-survey-agent-change-approvals/)
+eSecurityPlanet(가트너 조사 2차 보도) · 영어 · 이해관계: 자문업 조사
+- 44%는 역할별 필수 AI 리터러시·위험 교육이 없다고 했고, 43%는 현업 부서에 AI 책임자가 없다.
+- 에이전트 권한 안의 행동도 다른 시스템에 피해를 줄 수 있어, 고위험 작업엔 사람 승인이 권고됐다.
+→ 왜 중요한가: 교육이 '쓰는 법'에서 '권한·승인 기준' 교육으로 넓어져야 한다는 근거다.
 
 ### 12/07 · [기업을 위한 코딩 에이전트 보안 가이드](https://claude.com/ko/resources/articles/enterprise-guide-to-securing-coding-agents)
 Anthropic · 한국어 · 이해관계: Anthropic 자사 제품 안내, 수치는 자사 연구

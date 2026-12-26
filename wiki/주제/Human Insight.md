@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 28
-마지막 글: 2026-12-26
+글 수: 30
+마지막 글: 2026-12-27
 ---
 
 # Human Insight
@@ -12,6 +12,18 @@
 
 
 ## 2026년 12월
+
+### 12/27 · [테네시대 하슬람 경영대학 '학습 민첩성' 하루 과정: AI로 적응력을 키운다](https://haslam.utk.edu/executive-course/leadership-strategy-programs/learning-agility-adapting-with-purpose-to-evolve-and-excel-in-uncertainty/)
+UT Haslam 임원교육 · 영어 · 이해관계: 자사 과정 홍보
+- 1일 과정. 학습 민첩성의 기초를 다루고, AI로 개인·직무 적응력을 높이는 방법을 살핀다.
+- 지속적 개선과 빠르게 바뀌는 일터의 학습 전략을 세운다. 모듈·가격·일정은 공개되지 않았다.
+→ 왜 중요한가: '배우는 법을 배우기'를 하루 과정으로 쪼갠 사례로, 구체 구성은 직접 문의가 필요하다.
+
+### 12/27 · [MIT 논문: 사람은 AI 예측에 덜 반응하고, 확신하는 AI 앞에서 노력을 줄인다](https://economics.mit.edu/sites/default/files/inline-files/AI_Design__Sufficient_Statistics%20Dec%209%202026.pdf)
+MIT·와튼 연구진 워킹페이퍼 · 영어 · 이해관계: 심사 전 워킹페이퍼
+- 온라인 팩트체크 실험에서 사람은 AI 예측에 덜 반응했고, 원인은 자기 판단에 대한 과신이 더 컸다.
+- 최적안은 AI가 확신하는 건은 자동화, 불확실한 건은 사람에게 맡기는 것이다. AI 보조의 추가 이득은 미미했다.
+→ 왜 중요한가: 사람-AI 협업은 '모두 같이'가 아니라 역할 분담 설계 문제임을 보여 준다.
 
 ### 12/26 · [MIT 슬론 신규 임원과정 '혁신과 AI': 판단과 신뢰를 지키며 AI를 혁신에 넣는다](https://executive.mit.edu/webinar/innovation-in-the-age-of-ai.html)
 MIT Sloan 임원교육(과정 판매처) · 영어 · 이해관계: 자사 과정 홍보
