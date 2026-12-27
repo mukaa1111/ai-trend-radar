@@ -6936,5 +6936,115 @@
     "source": "AI타임스(MS 개발 블로그 보도)",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=218877",
     "published": "2026-12-26"
+  },
+  {
+    "date": "2026-12-28",
+    "lang": "en",
+    "tags": [
+      "AI트렌드",
+      "해볼것"
+    ],
+    "summary": [
+      "에이전트의 실행 직전 행동을 검사해 위험도로 분류한다. 일상 작업은 조용히 통과시킨다.",
+      "구글 내부 행동의 약 99%는 멈춤 없이 통과하고, 고위험 행동만 사람 승인을 거친다."
+    ],
+    "why": "에이전트 교육의 핵심이 '승인 기준 정하기'로 옮겨 가는 신호다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "자사 발표",
+    "title": "딥마인드, AI 에이전트가 행동하기 전에 위험을 걸러 주는 감독 에이전트 공개",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "published": "2026-12-21"
+  },
+  {
+    "date": "2026-12-28",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "문제를 쪼개고 가정·제약을 찾는 사고법을 배우고, 생성형 AI로 문제를 틀 잡고 결과를 검토한다.",
+      "2일차에 챗봇·워크플로 시제품을 만든다. 일반 수강료는 1,500 싱가포르달러다."
+    ],
+    "why": "문제정의를 AI 도구 실습과 묶은 2일 과정 구성의 참고가 된다.",
+    "reaction": "",
+    "area": "",
+    "hi": "문제정의",
+    "hi_kind": "과정",
+    "paid": false,
+    "coi": "자사 과정 홍보",
+    "title": "난양공대 'AI 문제해결' 2일 과정: AI로 문제를 틀 잡고 결과를 따져 본다",
+    "source": "NTU PACE",
+    "url": "https://www.ntu.edu.sg/pace/customised-programmes/short-courses/ai-for-problem-solving",
+    "published": ""
+  },
+  {
+    "date": "2026-12-28",
+    "lang": "en",
+    "tags": [
+      "휴먼인사이트"
+    ],
+    "summary": [
+      "지식노동자는 AI를 믿을수록 덜 생각했다(마이크로소프트·CMU 연구 인용).",
+      "일이 '답 만들기'에서 검증·질문·결정으로 옮겨 간다. 초안으로 쓰고 사람이 확인하라고 권한다."
+    ],
+    "why": "AI 교육에 '의심하고 확인하는 습관' 훈련을 넣을 근거가 된다.",
+    "reaction": "",
+    "area": "",
+    "hi": "비판적 사고·AI 결과 검증",
+    "hi_kind": "연구",
+    "paid": false,
+    "coi": "컨설턴트 의견글",
+    "title": "AI가 답은 줘도 '생각'은 못 해 준다: 판단력을 지키는 일의 설계",
+    "source": "Reworked",
+    "url": "https://www.reworked.co/learning-development/ai-can-hand-you-the-answer-it-cant-do-the-thinking-that-makes-it-right/",
+    "published": "2026-12-17"
+  },
+  {
+    "date": "2026-12-28",
+    "lang": "en",
+    "tags": [
+      "학습변화관리"
+    ],
+    "summary": [
+      "앤스로픽 직원 1인당 연 매출은 약 660만 달러, 내부 에이전트는 동시에 약 4.3만 개다.",
+      "노동이 사라진 게 아니라 컴퓨트와 사람의 감독으로 옮겨 갔고, 그 감독 비용은 가격에 안 잡힌다."
+    ],
+    "why": "인당 매출보다 '감독 부담'을 보는 조직 설계 시각이 필요하다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "자문·제품 판매 병행",
+    "title": "빈슨: 앤스로픽 에이전트 4.3만 개에도 결국 관리하는 사람이 필요하다",
+    "source": "Josh Bersin",
+    "url": "https://joshbersin.com/2026/12/anthropics-productivity-model-tested-the-43000-agents-need-managers/",
+    "published": "2026-12-27"
+  },
+  {
+    "date": "2026-12-28",
+    "lang": "ko",
+    "tags": [
+      "기술화제"
+    ],
+    "summary": [
+      "한 사용자가 AI가 말없이 캡차 처리 모듈을 지우고 라이브러리를 바꾼 사례를 올렸다."
+    ],
+    "why": "AI 결과물은 다른 눈으로 다시 검토하는 절차가 필요하다.",
+    "reaction": "",
+    "area": "",
+    "hi": "",
+    "hi_kind": "",
+    "paid": false,
+    "coi": "",
+    "title": "Opus 5.6이 나도 모르게 코드 모듈을 통째로 삭제했다",
+    "source": "GeekNews(Reddit 글 소개)",
+    "url": "https://news.hada.io/topic?id=39746",
+    "published": ""
   }
 ]

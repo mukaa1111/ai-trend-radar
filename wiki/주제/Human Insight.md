@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 30
-마지막 글: 2026-12-27
+글 수: 32
+마지막 글: 2026-12-28
 ---
 
 # Human Insight
@@ -12,6 +12,18 @@
 
 
 ## 2026년 12월
+
+### 12/28 · [난양공대 'AI 문제해결' 2일 과정: AI로 문제를 틀 잡고 결과를 따져 본다](https://www.ntu.edu.sg/pace/customised-programmes/short-courses/ai-for-problem-solving)
+NTU PACE · 영어 · 이해관계: 자사 과정 홍보
+- 문제를 쪼개고 가정·제약을 찾는 사고법을 배우고, 생성형 AI로 문제를 틀 잡고 결과를 검토한다.
+- 2일차에 챗봇·워크플로 시제품을 만든다. 일반 수강료는 1,500 싱가포르달러다.
+→ 왜 중요한가: 문제정의를 AI 도구 실습과 묶은 2일 과정 구성의 참고가 된다.
+
+### 12/28 · [AI가 답은 줘도 '생각'은 못 해 준다: 판단력을 지키는 일의 설계](https://www.reworked.co/learning-development/ai-can-hand-you-the-answer-it-cant-do-the-thinking-that-makes-it-right/)
+Reworked · 영어 · 이해관계: 컨설턴트 의견글
+- 지식노동자는 AI를 믿을수록 덜 생각했다(마이크로소프트·CMU 연구 인용).
+- 일이 '답 만들기'에서 검증·질문·결정으로 옮겨 간다. 초안으로 쓰고 사람이 확인하라고 권한다.
+→ 왜 중요한가: AI 교육에 '의심하고 확인하는 습관' 훈련을 넣을 근거가 된다.
 
 ### 12/27 · [테네시대 하슬람 경영대학 '학습 민첩성' 하루 과정: AI로 적응력을 키운다](https://haslam.utk.edu/executive-course/leadership-strategy-programs/learning-agility-adapting-with-purpose-to-evolve-and-excel-in-uncertainty/)
 UT Haslam 임원교육 · 영어 · 이해관계: 자사 과정 홍보
