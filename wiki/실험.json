@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-29",
+  "date": "2026-12-29",
+  "label": "답 말고 힌트 받기",
+  "text": "모르는 업무 질문 하나를 AI에 \"정답 말고 힌트 3개만\"이라 하고 내 힘으로 풀어 본다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-28",
   "date": "2026-12-28",
   "label": "AI 승인선 3줄 긋기",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false

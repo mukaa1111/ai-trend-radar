@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 32
-마지막 글: 2026-12-28
+글 수: 34
+마지막 글: 2026-12-29
 ---
 
 # Human Insight
@@ -12,6 +12,18 @@
 
 
 ## 2026년 12월
+
+### 12/29 · [미국 CSIS 'AI 의사결정' 1.5일 과정: AI 분석으로 편향을 찾아 결정을 고친다](https://www.csis.org/executive-education/courses/ai-executive-decision-making)
+CSIS 경영자과정 · 영어 · 이해관계: 자사 과정 홍보
+- AI-사람 팀워크, 인지 편향, 레드팀 기법을 배우고 시나리오 게임으로 전략 결정을 고쳐 본다.
+- 2027년 3월 16~17일 열리며 수강료는 2,500달러, 정책 분야 중·고위 임원이 대상이다.
+→ 왜 중요한가: 'AI 쓰는 법'과 '편향 점검'을 한 과정에 묶은 구성의 참고가 된다.
+
+### 12/29 · [AI 때문에 생각이 약해지는 게 아니라 '쓰는 방식'이 문제다](https://www.hcamag.com/us/news/general/ai-isnt-making-your-workers-dumber-how-they-use-it-might-be/601564)
+HRD America · 영어
+- 완성 답만 받은 사람은 AI 없이 푼 문제 정답률이 57%로, 안 쓴 사람 73%보다 낮았다(1,222명 실험).
+- 힌트·설명을 구한 사람은 하락이 없었다. 마찰 훈련, AI 없는 평가, 속도 위주 KPI 손질을 권한다.
+→ 왜 중요한가: AI 교육에 '답 대신 힌트 요청' 습관을 넣을 근거가 된다.
 
 ### 12/28 · [난양공대 'AI 문제해결' 2일 과정: AI로 문제를 틀 잡고 결과를 따져 본다](https://www.ntu.edu.sg/pace/customised-programmes/short-courses/ai-for-problem-solving)
 NTU PACE · 영어 · 이해관계: 자사 과정 홍보
