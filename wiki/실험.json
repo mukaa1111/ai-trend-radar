@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-30",
+  "date": "2026-12-30",
+  "label": "노트북에 내 자료 넣기",
+  "text": "제미나이 노트북에 업무 문서 하나를 넣고 근거 인용이 붙은 3줄 요약을 받아 본다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-29",
   "date": "2026-12-29",
   "label": "답 말고 힌트 받기",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false

@@ -7134,5 +7134,71 @@
   "source": "AI타임스",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218932",
   "published": "2026-12-28"
+ },
+ {
+  "date": "2026-12-30",
+  "reaction": "",
+  "area": "",
+  "paid": false,
+  "hi": "",
+  "hi_kind": "",
+  "coi": "Google 자사 발표",
+  "lang": "en",
+  "tags": [
+   "AI트렌드",
+   "해볼것"
+  ],
+  "summary": [
+   "업무용 '제미나이 에이전트'가 전 세계로 확대됐고, 한 입력창에서 사내 앱을 연결해 일을 시킨다.",
+   "제미나이 노트북은 환각이 93% 줄었다고 하며, 녹음 8시간·93개 언어 전사 모델도 나왔다."
+  ],
+  "why": "사내 자료로 교육안 초안·워크숍 녹취 정리를 바로 시험해 볼 수 있다.",
+  "title": "구글 12월 AI 소식: 업무용 제미나이 에이전트, 노트북 정확도 개선",
+  "source": "Google 블로그",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+  "published": "2026-12-29"
+ },
+ {
+  "date": "2026-12-30",
+  "reaction": "",
+  "area": "",
+  "paid": false,
+  "hi": "위임 판단·AI 감독",
+  "hi_kind": "과정",
+  "coi": "자사 과정 홍보",
+  "lang": "en",
+  "tags": [
+   "휴먼인사이트"
+  ],
+  "summary": [
+   "온라인 3주(주 5~7시간)로 관리자 역할 재정의, 신뢰·판단·'도제 문제', 에이전트 관리 지침서 작성을 다룬다.",
+   "다음 개강은 2027년 1월 18일, 수강료는 1,900달러이며 관리자를 대상으로 한다."
+  ],
+  "why": "자동화와 보조 업무를 가르는 과정 구성이 사내 관리자 과정의 틀이 된다.",
+  "title": "MIT 슬론 '사람과 AI 에이전트 팀 관리' 3주 과정: 관리자 역할부터 다시 짠다",
+  "source": "MIT 슬론 임원교육",
+  "url": "https://executive.mit.edu/course/managing-ai-and-people/a05U100000FpmLJIAZ.html",
+  "published": ""
+ },
+ {
+  "date": "2026-12-30",
+  "reaction": "",
+  "area": "",
+  "paid": false,
+  "hi": "",
+  "hi_kind": "",
+  "coi": "",
+  "lang": "ko",
+  "tags": [
+   "기술화제"
+  ],
+  "summary": [
+   "베테랑 앱 개발자가 AI로 에뮬레이터를 하루, 심시티 지도 화면을 20분 만에 만들었다고 밝혔다."
+  ],
+  "why": "기능 구현보다 무엇을 만들지 정하는 판단이 교육 주제가 된다.",
+  "title": "수년 걸려 만든 앱도 AI가 순식간에 복제…개발자들 '소프트웨어 종말론'",
+  "source": "AI타임스",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218963",
+  "published": "2026-12-29"
  }
 ]

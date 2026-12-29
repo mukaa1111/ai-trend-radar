@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 34
-마지막 글: 2026-12-29
+글 수: 35
+마지막 글: 2026-12-30
 ---
 
 # Human Insight
@@ -12,6 +12,12 @@
 
 
 ## 2026년 12월
+
+### 12/30 · [MIT 슬론 '사람과 AI 에이전트 팀 관리' 3주 과정: 관리자 역할부터 다시 짠다](https://executive.mit.edu/course/managing-ai-and-people/a05U100000FpmLJIAZ.html)
+MIT 슬론 임원교육 · 영어 · 이해관계: 자사 과정 홍보
+- 온라인 3주(주 5~7시간)로 관리자 역할 재정의, 신뢰·판단·'도제 문제', 에이전트 관리 지침서 작성을 다룬다.
+- 다음 개강은 2027년 1월 18일, 수강료는 1,900달러이며 관리자를 대상으로 한다.
+→ 왜 중요한가: 자동화와 보조 업무를 가르는 과정 구성이 사내 관리자 과정의 틀이 된다.
 
 ### 12/29 · [미국 CSIS 'AI 의사결정' 1.5일 과정: AI 분석으로 편향을 찾아 결정을 고친다](https://www.csis.org/executive-education/courses/ai-executive-decision-making)
 CSIS 경영자과정 · 영어 · 이해관계: 자사 과정 홍보
