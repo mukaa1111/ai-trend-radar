@@ -7200,5 +7200,92 @@
   "source": "AI타임스",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218963",
   "published": "2026-12-29"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "AI 에이전트가 AI 사용량(토큰)의 79%: 사람보다 8배 쓴다",
+  "source": "AI타임스",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219007",
+  "lang": "ko",
+  "tags": [
+   "AI트렌드"
+  ],
+  "summary": [
+   "지난 1년 토큰 중 에이전트 비중이 19%에서 79%로 늘었고, 요청당 평균 8.6만 토큰을 쓴다.",
+   "유료 토큰 평균 단가는 84% 내렸고, 오픈 모델 비중은 31%에서 78%가 됐다."
+  ],
+  "why": "직원이 '묻는' AI에서 '맡기는' AI로 가는 흐름이 숫자로 보인다.",
+  "reaction": "",
+  "area": "",
+  "hi": "",
+  "hi_kind": "",
+  "paid": false,
+  "coi": "라우팅 업체 자체 집계",
+  "published": "2026-12-30"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "케임브리지 저지 '비즈니스 애널리틱스와 AI' 8주 과정: 결정에 쓰는 데이터 읽기",
+  "source": "Cambridge Judge 임원교육",
+  "url": "https://www.jbs.cam.ac.uk/execed/open-programmes/business-analytics-decision-making-using-data/",
+  "lang": "en",
+  "tags": [
+   "휴먼인사이트"
+  ],
+  "summary": [
+   "온라인 8주(주 4~6시간): 의사결정에 데이터 잇기, 실험 설계, 인과 분석, 생성형 AI, 윤리를 다룬다.",
+   "다음 개강은 2027년 2월 18일, 수강료 2,250파운드이며 분석 프로젝트를 이끄는 관리자가 대상이다."
+  ],
+  "why": "'결정에 맞는 데이터 고르기' 순서가 분석적 사고 과정의 모듈 틀이 된다.",
+  "reaction": "",
+  "area": "",
+  "hi": "분석적 사고",
+  "hi_kind": "과정",
+  "paid": false,
+  "coi": "자사 과정 홍보",
+  "published": ""
+ },
+ {
+  "date": "2026-12-31",
+  "title": "AI 계획은 중간관리자에 투자하지 않으면 실패한다: ADP 조사 해설",
+  "source": "Business Today",
+  "url": "https://www.businesstoday.in/jobs/story/why-companies-ai-plans-will-fail-without-investing-in-middle-managers-574662-2026-12-21",
+  "lang": "en",
+  "tags": [
+   "탐색주제"
+  ],
+  "summary": [
+   "ADP 2027 HR 트렌드 조사에서 관리자 역량은 모든 규모 기업의 우선순위 맨 끝이었다.",
+   "AI를 쓰거나 시범 도입한 곳은 대기업 97%, 중견 92%, 소기업 69%이며 표본 규모는 안 나온다."
+  ],
+  "why": "관리자 AI 교육이 후순위인 현실을 설득할 근거가 된다.",
+  "reaction": "",
+  "area": "리더·관리자",
+  "hi": "",
+  "hi_kind": "",
+  "paid": false,
+  "coi": "ADP는 HR 서비스업",
+  "published": "2026-12-21"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "AI로 닷새 만에 만든 103분짜리 '귀멸의 칼날'…소니, 저작권 신고로 삭제",
+  "source": "AI타임스",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218999",
+  "lang": "ko",
+  "tags": [
+   "기술화제"
+  ],
+  "summary": [
+   "개인이 약 2천 달러로 팬메이드 극장판을 만들어 X 조회 1,700만 회를 넘긴 뒤 내려갔다."
+  ],
+  "why": "만드는 힘이 쉬워질수록 저작권·원작 존중 교육이 필요하다.",
+  "reaction": "",
+  "area": "",
+  "hi": "",
+  "hi_kind": "",
+  "paid": false,
+  "coi": "",
+  "published": "2026-12-30"
  }
 ]

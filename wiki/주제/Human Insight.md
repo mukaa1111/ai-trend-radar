@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 35
-마지막 글: 2026-12-30
+글 수: 36
+마지막 글: 2026-12-31
 ---
 
 # Human Insight
@@ -12,6 +12,12 @@
 
 
 ## 2026년 12월
+
+### 12/31 · [케임브리지 저지 '비즈니스 애널리틱스와 AI' 8주 과정: 결정에 쓰는 데이터 읽기](https://www.jbs.cam.ac.uk/execed/open-programmes/business-analytics-decision-making-using-data/)
+Cambridge Judge 임원교육 · 영어 · 이해관계: 자사 과정 홍보
+- 온라인 8주(주 4~6시간): 의사결정에 데이터 잇기, 실험 설계, 인과 분석, 생성형 AI, 윤리를 다룬다.
+- 다음 개강은 2027년 2월 18일, 수강료 2,250파운드이며 분석 프로젝트를 이끄는 관리자가 대상이다.
+→ 왜 중요한가: '결정에 맞는 데이터 고르기' 순서가 분석적 사고 과정의 모듈 틀이 된다.
 
 ### 12/30 · [MIT 슬론 '사람과 AI 에이전트 팀 관리' 3주 과정: 관리자 역할부터 다시 짠다](https://executive.mit.edu/course/managing-ai-and-people/a05U100000FpmLJIAZ.html)
 MIT 슬론 임원교육 · 영어 · 이해관계: 자사 과정 홍보

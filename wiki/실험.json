@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2026-12-31",
+  "date": "2026-12-31",
+  "label": "맡긴 일 3개 적기",
+  "text": "이번 주 AI에 시킨 일 3개를 '한 번에 끝 / 여러 번 고쳐 시킴'으로 나눠 적는다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2026-12-30",
   "date": "2026-12-30",
   "label": "노트북에 내 자료 넣기",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false
