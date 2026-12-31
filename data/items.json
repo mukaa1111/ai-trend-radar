@@ -7287,5 +7287,92 @@
   "paid": false,
   "coi": "",
   "published": "2026-12-30"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "그록 5 베타 공개: 지능 점수 25점 오르고 작업당 비용은 절반 아래로",
+  "source": "AI타임스",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219081",
+  "lang": "ko",
+  "tags": [
+   "AI트렌드"
+  ],
+  "summary": [
+   "신청자 대상 베타. API 가격은 이전과 같고 컨텍스트 50만 토큰, 베타 중 50% 할인.",
+   "인공분석 지수 60으로 클로드 오퍼스 5.6(65)·GPT-6.3(61)보다 낮고, 에이전트 업무 지수는 1위라고 한다."
+  ],
+  "why": "모델 선택 기준이 '점수'에서 '작업당 비용'으로 옮겨 간다.",
+  "reaction": "",
+  "area": "",
+  "hi": "",
+  "hi_kind": "",
+  "paid": false,
+  "coi": "자사 평가·제3자 지수 혼합",
+  "published": "2026-12-31"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "퍼듀대 '변화하는 세계의 영향력 리더십' 6주 온라인 과정",
+  "source": "Purdue Daniels 경영대학원",
+  "url": "https://www.business.purdue.edu/news/features/2026/new-program-for-leaders-navigating-changing-workplace.php",
+  "lang": "en",
+  "tags": [
+   "휴먼인사이트"
+  ],
+  "summary": [
+   "주 1회 웨비나 6회와 75분 라이브 랩. 감성지능·AI와 소통, 협상·갈등, 임원 존재감을 다룬다.",
+   "중간·고위 관리자 대상, 수료 시 인증서. 수강료는 페이지에 없다."
+  ],
+  "why": "'사람 다루는 힘'을 6주 모듈로 쪼갠 과정 틀로 참고할 만하다.",
+  "reaction": "",
+  "area": "",
+  "hi": "공감·소통·설득",
+  "hi_kind": "과정",
+  "paid": false,
+  "coi": "자사 과정 홍보",
+  "published": ""
+ },
+ {
+  "date": "2027-01-01",
+  "title": "2027년 'AI 10배' 전망: 기술보다 사회가 적응하는 속도가 과제",
+  "source": "AI타임스",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219080",
+  "lang": "ko",
+  "tags": [
+   "학습변화관리"
+  ],
+  "summary": [
+   "AI 변화 속도가 사회의 이해·도입 속도를 앞서, 쓰는 사람과 아닌 사람 격차가 벌어진다는 전망.",
+   "포레스터는 모델보다 통제·검증 장치가 도입 기준이 된다고 본다. 수치 자료는 없다."
+  ],
+  "why": "교육이 '도구 사용'보다 격차 줄이기에 맞춰져야 한다는 논거가 된다.",
+  "reaction": "",
+  "area": "",
+  "hi": "",
+  "hi_kind": "",
+  "paid": false,
+  "coi": "투자자·컨설팅사 전망 모음",
+  "published": "2027-01-01"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "MS 개발자 \"나는 소프트웨어와 결별\"",
+  "source": "AI타임스",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219078",
+  "lang": "ko",
+  "tags": [
+   "기술화제"
+  ],
+  "summary": [
+   "개발자가 AI에 시키면 필요한 앱이 바로 나온다며 앱 개발을 '잔디 깎기'에 비유했다(12/29 블로그)."
+  ],
+  "why": "코딩 자체보다 무엇을 만들지 정하는 힘이 남는다.",
+  "reaction": "",
+  "area": "",
+  "hi": "",
+  "hi_kind": "",
+  "paid": false,
+  "coi": "",
+  "published": "2026-12-31"
  }
 ]
