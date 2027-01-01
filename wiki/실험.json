@@ -1,5 +1,19 @@
 [
  {
+  "brief": "2027-01-02",
+  "date": "2027-01-02",
+  "label": "총액 견적 메일 써 보기",
+  "text": "최근 사려는 물건 하나의 \"수수료 포함 총액 견적 요청\" 메일을 AI로 써 본다.",
+  "minutes": "15분",
+  "article": "",
+  "done": false,
+  "keep": false,
+  "stale": false,
+  "result": "",
+  "resultDate": "",
+  "private": false
+ },
+ {
   "brief": "2027-01-01",
   "date": "2027-01-01",
   "label": "모델 비용 비교",
@@ -106,7 +120,7 @@
   "article": "",
   "done": false,
   "keep": false,
-  "stale": false,
+  "stale": true,
   "result": "",
   "resultDate": "",
   "private": false

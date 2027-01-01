@@ -7374,5 +7374,114 @@
   "paid": false,
   "coi": "",
   "published": "2026-12-31"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "AI에 자동차 리스 협상을 맡겼더니 3년 비용 1,000달러 줄었다",
+  "source": "AI타임스",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219103",
+  "lang": "ko",
+  "tags": [
+   "AI트렌드"
+  ],
+  "summary": [
+   "은퇴한 경영자가 AI 에이전트로 기아 대리점 5곳과 며칠간 메일을 주고받아 원하는 차를 구했다.",
+   "모든 수수료를 합친 총액을 계속 요구해 딜러가 지치지 않는다. 한 건은 협상이 결렬됐다."
+  ],
+  "why": "직원이 사고 파는 일을 에이전트에 맡기는 연습이 곧 AI 활용 교육 소재가 된다.",
+  "reaction": "딜러 직원은 \"일반 고객이 안 쓰는 리스 용어를 쓴다\"고 했다(AI타임스).",
+  "area": "",
+  "hi": "",
+  "hi_kind": "",
+  "paid": false,
+  "coi": "2차 요약, 업체 홍보 포함",
+  "published": "2027-01-01"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "AI가 일을 다 가져간 뒤 사람이 할 일: 102인의 전망 모음",
+  "source": "GeekNews(Every 원문 요약)",
+  "url": "https://news.hada.io/topic?id=40113",
+  "lang": "ko",
+  "tags": [
+   "휴먼인사이트"
+  ],
+  "summary": [
+   "창업자·개발자·작가 102명이 답했다. 안목의 값은 돈 내는 쪽이 알아보느냐에 달렸다는 의견이 있다.",
+   "주니어가 숙련자의 판단을 보고 배울 자리를 일부러 만들자는 제안이 여럿 나왔다."
+  ],
+  "why": "안목 과정에 쓸 '결정 이유를 설명하게 하는 평가' 아이디어를 얻는다.",
+  "reaction": "",
+  "area": "",
+  "hi": "안목(취향)",
+  "hi_kind": "연구",
+  "paid": false,
+  "coi": "조사 아닌 전망 모음",
+  "published": "2027-01-01"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "채용 담당자 91%가 AI를 쓴다: 이력서 걸러내기는 '좋은 지원자 탈락'이 최대 걱정",
+  "source": "Paylocity 조사 전재(KEYT)",
+  "url": "https://keyt.com/stacker-business-economy/2026/12/23/5-ai-recruiting-trends-reshaping-hiring-in-2027-and-what-hr-leaders-need-to-know-now/",
+  "lang": "en",
+  "tags": [
+   "탐색주제"
+  ],
+  "summary": [
+   "미국 관리자급 1,042명 조사(5월): 67%가 이력서 선별에 AI 사용, 43%는 주 6시간 이상 절감.",
+   "가장 큰 어려움은 좋은 지원자가 걸러지는 것(26%). 면접·소통에 AI를 쓰는 곳은 35%."
+  ],
+  "why": "HR 스스로 AI를 쓰는 첫 단계에서 '감독 장치'가 과제임을 보여 준다.",
+  "reaction": "",
+  "area": "HR 자체의 AX",
+  "hi": "",
+  "hi_kind": "",
+  "paid": false,
+  "coi": "HR 소프트웨어사 기고",
+  "published": "2026-12-23"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "AI로 모니터 펌웨어 개조",
+  "source": "AI타임스",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=219104",
+  "lang": "ko",
+  "tags": [
+   "기술화제"
+  ],
+  "summary": [
+   "펌웨어 경험 없는 개발자가 챗GPT·코덱스로 MSI 모니터 비공식 펌웨어를 만들었다(TechPowerUp 12/27)."
+  ],
+  "why": "남의 제품 속을 고치는 문턱이 낮아지나 고장 책임은 본인 몫이다.",
+  "reaction": "",
+  "area": "",
+  "hi": "",
+  "hi_kind": "",
+  "paid": false,
+  "coi": "",
+  "published": "2027-01-01"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "로테르담 경영대학원 'AI 창의적 사고' 5주 온라인 단기과정",
+  "source": "RSM 임원교육 (직접 저장)",
+  "url": "https://www.rsm.nl/education/executive-education/news/detail/15909-new-executive-education-short-course-launched-ai-for-creative-thinking/",
+  "lang": "en",
+  "tags": [
+   "휴먼인사이트"
+  ],
+  "summary": [
+   "2시간 라이브 5회를 5주에 걸쳐 진행하고 과제·실습·동료 피드백을 더한다.",
+   "생성형 AI로 창의 과정 전체를 거치며 아이디어 포트폴리오를 만든다. 첫 기수 2026-09-11."
+  ],
+  "why": "직접 저장한 글.",
+  "reaction": "",
+  "area": "",
+  "hi": "창의성·질문하는 힘",
+  "hi_kind": "과정",
+  "paid": false,
+  "coi": "자사 과정 홍보",
+  "published": "2026-03-17"
  }
 ]

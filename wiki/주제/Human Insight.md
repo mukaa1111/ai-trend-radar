@@ -1,7 +1,7 @@
 ---
 주제: Human Insight
-글 수: 37
-마지막 글: 2027-01-01
+글 수: 39
+마지막 글: 2027-01-02
 ---
 
 # Human Insight
@@ -12,6 +12,19 @@
 
 
 ## 2027년 1월
+
+### 01/02 · [AI가 일을 다 가져간 뒤 사람이 할 일: 102인의 전망 모음](https://news.hada.io/topic?id=40113)
+GeekNews(Every 원문 요약) · 한국어 · 이해관계: 조사 아닌 전망 모음
+- 창업자·개발자·작가 102명이 답했다. 안목의 값은 돈 내는 쪽이 알아보느냐에 달렸다는 의견이 있다.
+- 주니어가 숙련자의 판단을 보고 배울 자리를 일부러 만들자는 제안이 여럿 나왔다.
+→ 왜 중요한가: 안목 과정에 쓸 '결정 이유를 설명하게 하는 평가' 아이디어를 얻는다.
+
+### 01/02 · [로테르담 경영대학원 'AI 창의적 사고' 5주 온라인 단기과정](https://www.rsm.nl/education/executive-education/news/detail/15909-new-executive-education-short-course-launched-ai-for-creative-thinking/)
+RSM 임원교육 (직접 저장) · 영어 · 이해관계: 자사 과정 홍보
+- 2시간 라이브 5회를 5주에 걸쳐 진행하고 과제·실습·동료 피드백을 더한다.
+- 생성형 AI로 창의 과정 전체를 거치며 아이디어 포트폴리오를 만든다. 첫 기수 2026-09-11.
+→ 왜 중요한가: 직접 저장한 글.
+👍 내 반응 (01/01): 직접 저장
 
 ### 01/01 · [퍼듀대 '변화하는 세계의 영향력 리더십' 6주 온라인 과정](https://www.business.purdue.edu/news/features/2026/new-program-for-leaders-navigating-changing-workplace.php)
 Purdue Daniels 경영대학원 · 영어 · 이해관계: 자사 과정 홍보
@@ -198,6 +211,7 @@ RSM 경영교육 · 영어 · 이해관계: 과정 판매처
 - 온라인 2시간 라이브 5회와 과제·실습. 마지막에 AI로 만든 아이디어 포트폴리오를 낸다.
 - 대상은 제품·마케팅·사업개발 등 창의적 문제해결 직무. 수강생끼리 피드백한다.
 → 왜 중요한가: 창의성을 '결과물 포트폴리오'로 남기는 과정 설계의 본보기다.
+👍 내 반응 (01/01): 직접 저장
 
 ### 12/12 · [교사가 AI를 쓰자 학생들의 학습 동기가 떨어졌다](https://knowledge.wharton.upenn.edu/article/students-lose-motivation-when-teachers-use-ai/)
 Knowledge at Wharton · 영어
